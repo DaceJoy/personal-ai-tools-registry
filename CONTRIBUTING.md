@@ -59,6 +59,17 @@ last_verified: <date>
 runs_on:                       # where the household RUNS it; omit if installed nowhere. A new
   - "<host>: <how>, <version>" # upstream release raises an alarm only for entries carrying this
                                # (status: active is not that proxy -- 6 of 9 ran nowhere, 2026-11-23)
+harvested_elements:            # only for a HARVEST/ADOPT/PILOT verdict; omit otherwise
+  elements:                    # element grain (FamilyPAI FIT-MATRIX.md); 32 of 83 entries carry the
+                               # block but only 1 carries elements: (2026-11-29) -- add it on next touch
+    - id: E<n>                 # the element id in the verdict file
+      what: "<the element, one line>"
+      disposition: "<REIMPLEMENT | DEPEND | ...>"
+      closes: [N<nn>]          # FamilyPAI docs/NEEDS.md ids this element addresses -- the JOIN KEY:
+                               # a second consumer finds the entry by need id, not by tool name.
+                               # [] = no need named yet (say so; do not omit)
+  verdict_file: "familypai:<path to the graded target file>"
+  falsifier: "<the observation that would show the harvest failed>"
 added_by: ecosystem-scout | initial-setup | manual
 added_reason: "<why this tool was added>"
 ```
