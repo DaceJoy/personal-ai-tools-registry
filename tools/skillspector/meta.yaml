@@ -15,7 +15,7 @@ relevance_to_personalai:
   phase: 3
   replaces_what: null
   alternatives:
-    - AgentShield (registry active, verify-checklist step 14) -- same class, already run
+    - AgentShield (registry reads active, but 0 household callers and no install as of 2026-11-29)
 
 install:
   hint: "NOT installed: uv/pip or docker; a run on the CC host needs an isolation boundary first (N10 open)"
@@ -30,4 +30,4 @@ upstream_head: 636e4293e81c1e49b6730e011e2cdbc1029bd93a
 upstream_head_date: 2026-11-28
 last_verified: 2026-11-29
 added_by: manual
-added_reason: "WA link #kzc (2026-11-18); WATCH: may be a stronger scanner than AgentShield. Falsifier for PILOT: both run --no-llm in isolation on the household third-party skill dirs; PILOT if SkillSpector finds a true issue AgentShield misses"
+added_reason: "WA link #kzc (2026-11-18); WATCH; scan element = FamilyPAI docs/NEEDS.md I42 (IDEA). Falsifier for PILOT: an N-row for skill-content scanning with a failing probe, plus an isolation boundary (N10) to run --no-llm in"
