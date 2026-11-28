@@ -1,0 +1,10 @@
+#!/bin/sh
+# Thin post-commit dispatcher (household rule code-process-commodity-layer (4), W381). Logic lives once in FamilyPAI
+# scripts/git-hooks/household-post-commit.sh and ships via familypai-core: (1) const-mutant WARN for a test file the
+# commit ADDED (W107), (2) realign the shared index after a commit built in a private/temp GIT_INDEX_FILE (W352).
+# Runs after the commit exists, outside .git/index.lock; WARN-only, never fails a commit.
+for d in "${PAI_GIT_HOOKS_DIR:-}" "$HOME/code/active/familypai-core/scripts/git-hooks" \
+         "$HOME/code/active/FamilyPAI/scripts/git-hooks"; do
+  [ -n "$d" ] && [ -f "$d/household-post-commit.sh" ] && { bash "$d/household-post-commit.sh" || true; exit 0; }
+done
+exit 0
