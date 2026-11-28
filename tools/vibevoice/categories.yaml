@@ -1,0 +1,17 @@
+tool_id: vibevoice
+detected_by: intake-batch-44
+detected_date: 2026-11-29
+
+primary_category: text-to-speech
+
+keywords:
+  - text to speech
+  - speech recognition
+
+use_cases:
+  - "Polish TTS candidate once a dedicated GPU exists"
+
+tags:
+  phase: [3]
+  type: [model, voice]
+  maintained_by: company-microsoft

@@ -1,0 +1,34 @@
+tool_id: vibevoice
+display_name: VibeVoice (Microsoft)
+category: text-to-speech
+status: watch
+type: model
+
+source:
+  github: https://github.com/microsoft/VibeVoice
+  docs: https://github.com/microsoft/VibeVoice#readme
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Open TTS (7B, Realtime-0.5B with an experimental PL voice) and ASR (50+ languages, diarization, CPU BitNet build) models"
+  phase: 3
+  replaces_what: null
+  alternatives:
+    - Piper + engine marek (current WA voice path, mic 2026-11-11)
+    - whisper.cpp large-v3-turbo (N23 local winner, WER .057 FLEURS pl)
+
+install:
+  hint: "NOT installed; TTS revisit owned by test-lokalnych-tts trigger local-tts-gpu-recheck (needs a dedicated GPU)"
+  docs_url: https://github.com/microsoft/VibeVoice#readme
+  arm64_support: unknown
+
+licence: MIT
+maintained_by: company-microsoft
+upstream_fork: null
+verdict_source: familypai:MEMORY/WORK/20261118-173630_intake-link-batch-44-wa-links-of-2026-11-18-plus-the-free-sa/targets/REPO-26.md
+upstream_head: 16fb2cb1217c9934a886e1948ffb06120caa2df5
+upstream_head_date: 2026-10-08
+last_verified: 2026-11-29
+added_by: manual
+added_reason: "WA link #kzq (2026-11-18); WATCH: VibeVoice-7B is already the TTS baseline of thread 20261111-150737 (PARKED until a GPU); ASR publishes no Polish WER and N23's open half is the WA incumbent, not a local leg"

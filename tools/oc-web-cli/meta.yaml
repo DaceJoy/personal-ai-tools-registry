@@ -21,6 +21,7 @@ highlights:
   - "Ships as a Claude Code plugin/skill; one-line CLAUDE.md integration"
   - "Treats rendered page text as data, never instructions (prompt-injection aware)"
   - "Early: no JS rendering, write actions unimplemented, single maintainer, 694 stars"
+  - "Intake grade 2026-11-29 (IP-7a): WATCH. E1 compact numbered view + E2 honest empty render -> docs/NEEDS.md I40 (IDEA, route HARVEST); impersonation IGNORE[security], feed shortcuts IGNORE[dup]. Flip to HARVEST when a household fetch path measures a token or block-page defect"
   - "mic 2026-11-21: MIT permits ADAPTING the code (harvest its compact-render + site-shortcut patterns into our own fetch path) without ever executing upstream code on the host -- N10 blocks running untrusted code, not reading it; HARVEST is the open disposition"
 
 install:
@@ -31,7 +32,7 @@ install:
 licence: MIT
 maintained_by: individual
 upstream_fork: null
-verdict_source: FamilyPAI MEMORY/WORK/20261121-181935_fp-audit-fable-groundwork/AUDIT-P2.md (2026-11-21)
+verdict_source: familypai:MEMORY/WORK/20261118-173630_intake-link-batch-44-wa-links-of-2026-11-18-plus-the-free-sa/targets/REPO-26.md (intake grade 2026-11-29, answers IP-7a; earlier = FamilyPAI MEMORY/WORK/20261121-181935_fp-audit-fable-groundwork/AUDIT-P2.md)
 upstream_head: 4d645bc59c1963f7a8924951e8c36f6535d66f52            # only-cli/oc@main
 upstream_head_date: 2026-11-17
-last_verified: 2026-11-21
+last_verified: 2026-11-29

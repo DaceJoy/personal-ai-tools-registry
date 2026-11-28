@@ -1,0 +1,33 @@
+tool_id: skillspector
+display_name: SkillSpector (NVIDIA)
+category: security-scanning
+status: watch
+type: security-tooling
+
+source:
+  github: https://github.com/NVIDIA/skillspector
+  docs: https://github.com/NVIDIA/skillspector#readme
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Static (optional LLM) scanner for agent skills: malicious patterns, prompt injection, exfiltration, supply chain; SARIF/JSON, findings baseline"
+  phase: 3
+  replaces_what: null
+  alternatives:
+    - AgentShield (registry active, verify-checklist step 14) -- same class, already run
+
+install:
+  hint: "NOT installed: uv/pip or docker; a run on the CC host needs an isolation boundary first (N10 open)"
+  docs_url: https://github.com/NVIDIA/skillspector#readme
+  arm64_support: unknown
+
+licence: Apache-2.0
+maintained_by: company-nvidia
+upstream_fork: null
+verdict_source: familypai:MEMORY/WORK/20261118-173630_intake-link-batch-44-wa-links-of-2026-11-18-plus-the-free-sa/targets/REPO-26.md
+upstream_head: 636e4293e81c1e49b6730e011e2cdbc1029bd93a
+upstream_head_date: 2026-11-28
+last_verified: 2026-11-29
+added_by: manual
+added_reason: "WA link #kzc (2026-11-18); WATCH: may be a stronger scanner than AgentShield. Falsifier for PILOT: both run --no-llm in isolation on the household third-party skill dirs; PILOT if SkillSpector finds a true issue AgentShield misses"

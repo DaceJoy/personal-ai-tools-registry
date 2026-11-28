@@ -1,0 +1,17 @@
+tool_id: worktrunk
+detected_by: intake-batch-44
+detected_date: 2026-11-29
+
+primary_category: agent-orchestration
+
+keywords:
+  - git worktree
+  - parallel sessions
+
+use_cases:
+  - "One worktree per concurrent CC session so commits never share an index"
+
+tags:
+  phase: [3]
+  type: [cli, git]
+  maintained_by: individual

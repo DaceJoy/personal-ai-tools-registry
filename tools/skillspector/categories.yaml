@@ -1,0 +1,17 @@
+tool_id: skillspector
+detected_by: intake-batch-44
+detected_date: 2026-11-29
+
+primary_category: security-scanning
+
+keywords:
+  - skill security scan
+  - prompt injection
+
+use_cases:
+  - "Second opinion on a third-party skill before it enters ~/.claude/skills"
+
+tags:
+  phase: [3]
+  type: [cli, scanner]
+  maintained_by: company-nvidia
