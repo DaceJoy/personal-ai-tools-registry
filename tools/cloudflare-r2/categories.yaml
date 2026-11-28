@@ -1,0 +1,21 @@
+tool_id: cloudflare-r2
+detected_by: intake-batch-44
+detected_date: 2026-11-29
+
+primary_category: backup-storage
+additional_categories:
+  - object-storage
+
+keywords:
+  - object storage
+  - S3 compatible
+  - off-site backup
+  - zero egress
+
+use_cases:
+  - "Off-site encrypted copy of family data if mic wants fire/theft cover (pending decision signal 20261128-034927)"
+
+tags:
+  phase: [3]
+  type: [service, cloud, egress]
+  maintained_by: company-cloudflare

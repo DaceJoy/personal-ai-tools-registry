@@ -1,0 +1,32 @@
+tool_id: cloudflare-r2
+display_name: Cloudflare R2 (S3-compatible object storage)
+category: backup-storage
+status: watch
+type: infrastructure
+
+source:
+  github: null
+  docs: https://developers.cloudflare.com/r2/
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Candidate off-site target for an encrypted copy of family data (Data1T), only if mic wants fire/theft cover beyond the in-house OMV copy."
+  phase: 3
+  replaces_what: null
+  alternatives:
+    - OMV 192.168.0.5 in-house off-host copy (chosen by mic 2026-11-24 for CT dumps)
+    - private GitHub push (chosen 2026-11-22 for the bare repos)
+
+install:
+  hint: "no install: S3 API endpoint; would need an account and a key (never-tier credential step, mic)"
+  docs_url: https://developers.cloudflare.com/r2/pricing/
+  arm64_support: unknown
+
+maintained_by: company-cloudflare
+upstream_fork: null
+upstream_head: null
+upstream_head_date: null
+last_verified: 2026-11-29
+added_by: manual
+added_reason: "WA task 9f4a4fc9 (free SaaS stack); graded WATCH by FamilyPAI intake batch 44: no fit for CostPrism, ai-tutor or LibreChat; 411 G Data1T costs about 6 USD/month (free tier 10 GB, egress free; pricing page dateModified 2026-10-30). Verdict: familypai:MEMORY/WORK/20261118-173630_intake-link-batch-44-wa-links-of-2026-11-18-plus-the-free-sa/targets/SAAS-5.md"
