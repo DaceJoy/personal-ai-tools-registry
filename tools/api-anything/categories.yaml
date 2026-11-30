@@ -1,0 +1,18 @@
+tool_id: api-anything
+detected_by: intake-batch-47
+detected_date: 2026-11-30
+
+primary_category: scraping-tools
+additional_categories: []
+
+keywords:
+  - web read API
+  - http before browser
+  - self-repair
+
+use_cases:
+  - "See T14 in batch-47 WAVES-2-3.md"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

@@ -1,0 +1,18 @@
+tool_id: lemo-opuscar
+detected_by: intake-batch-47
+detected_date: 2026-11-30
+
+primary_category: video
+additional_categories: []
+
+keywords:
+  - film styles
+  - speech check
+  - render checks
+
+use_cases:
+  - "See T10 in batch-47 WAVES-2-3.md"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

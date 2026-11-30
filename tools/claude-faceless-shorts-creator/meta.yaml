@@ -1,0 +1,28 @@
+tool_id: claude-faceless-shorts-creator
+display_name: claude-faceless-shorts-creator (faceless Shorts pipeline on Remotion)
+category: video
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/hassancs91/claude-faceless-shorts-creator
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "MIT. Closest twin of the household faceless pipeline: captions from TTS word timestamps, phone-scale frame QA, SFX audibility by RMS difference, music bed mix. HARVEST candidate for I27; voice/SFX need paid ElevenLabs/fal keys."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261130-0946_intake-batch-47-ui-video-marketing-skills-and-git-search/targets/WAVES-2-3.md (T09)"
+  licence_spdx: "MIT"
+
+maintained_by: individual
+upstream_head: 773054bebbe460de0f31dcfda5315970b1c8b4f2
+upstream_head_date: 2026-08-18
+last_verified: 2026-11-30
+added_by: intake-batch-47
+added_reason: "mic 2026-11-30: batch 47 wave 2/3 (seam #mmf), WATCH"

@@ -1,0 +1,28 @@
+tool_id: api-anything
+display_name: goodnight000/api-anything (site read APIs learned from traffic)
+category: scraping-tools
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/goodnight000/api-anything
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "MIT. Learns a read API from a site's own traffic, plain HTTP before a browser, repairs itself. No need row. Defaults to a shared catalog (egress of what we read) unless --local-only; link fetching belongs to the household link seam."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261130-0946_intake-batch-47-ui-video-marketing-skills-and-git-search/targets/WAVES-2-3.md (T14)"
+  licence_spdx: "MIT"
+
+maintained_by: individual
+upstream_head: 57879477a2fbe84208df194babd7629a38269f58
+upstream_head_date: 2026-11-29
+last_verified: 2026-11-30
+added_by: intake-batch-47
+added_reason: "mic 2026-11-30: batch 47 wave 2/3 (seam #mm5), WATCH"

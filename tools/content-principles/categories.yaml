@@ -1,0 +1,17 @@
+tool_id: content-principles
+detected_by: intake-batch-47
+detected_date: 2026-11-30
+
+primary_category: skill-packs
+additional_categories: []
+
+keywords:
+  - short-form content
+  - hooks
+
+use_cases:
+  - "See T06 in batch-47 WAVES-2-3.md"
+
+tags:
+  phase: [3]
+  type: [harvest-source]
