@@ -6,7 +6,12 @@ SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "check-status.py"
 
 
 def run(root, *args):
-    return subprocess.run([sys.executable, str(SCRIPT), "--root", str(root), *args], capture_output=True, text=True)
+    return subprocess.run(
+        [sys.executable, str(SCRIPT), "--root", str(root), *args],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
 
 
 def entry(root, tid, body):
@@ -50,7 +55,9 @@ def test_staged_reads_the_index_not_the_worktree(tmp_path):
     subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
     entry(tmp_path, "t", "status: active\n")
     subprocess.run(["git", "-C", str(tmp_path), "add", "tools/t/meta.yaml"], check=True)
-    (tmp_path / "tools/t/meta.yaml").write_text('tool_id: t\nstatus: active\nruns_on:\n  - "h: x"\n', encoding="utf-8")
+    (tmp_path / "tools/t/meta.yaml").write_text(
+        'tool_id: t\nstatus: active\nruns_on:\n  - "h: x"\n', encoding="utf-8"
+    )
     assert run(tmp_path, "--staged").returncode == 1
     assert run(tmp_path).returncode == 0
 

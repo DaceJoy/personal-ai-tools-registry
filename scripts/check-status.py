@@ -11,6 +11,7 @@ One-directional on purpose: `watch` + runs_on is legal (a HARVESTED skill we run
   check-status.py --staged     only staged meta.yaml files, read from the index (the pre-commit form)
 Exit 0 = clean, 1 = a violation (listed), 2 = a file that does not parse.
 """
+
 import subprocess
 import sys
 from pathlib import Path
@@ -36,10 +37,28 @@ def sources(staged, root):
             yield str(p.relative_to(root)), p.read_text(encoding="utf-8")
         return
     names = subprocess.run(
-        ["git", "-C", str(root), "diff", "--cached", "--name-only", "--diff-filter=ACMR", "--", "tools/*/meta.yaml"],
-        capture_output=True, text=True, check=True).stdout.split()
+        [
+            "git",
+            "-C",
+            str(root),
+            "diff",
+            "--cached",
+            "--name-only",
+            "--diff-filter=ACMR",
+            "--",
+            "tools/*/meta.yaml",
+        ],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.split()
     for n in names:
-        blob = subprocess.run(["git", "-C", str(root), "show", f":{n}"], capture_output=True, text=True, check=True)
+        blob = subprocess.run(
+            ["git", "-C", str(root), "show", f":{n}"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
         yield n, blob.stdout
 
 
@@ -60,7 +79,10 @@ def main(argv):
     if broken:
         return 2
     if bad:
-        print("[check-status] add runs_on: (see CONTRIBUTING.md) or set status: watch", file=sys.stderr)
+        print(
+            "[check-status] add runs_on: (see CONTRIBUTING.md) or set status: watch",
+            file=sys.stderr,
+        )
         return 1
     print(f"[check-status] {seen} entries, 0 active without runs_on")
     return 0
