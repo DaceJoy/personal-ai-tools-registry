@@ -1,0 +1,30 @@
+tool_id: reanimate
+display_name: NiazMorshed2007/reanimate (UI motion clone-and-verify skill)
+category: ui
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/NiazMorshed2007/reanimate
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "MIT Claude Code skill: records a reference animation (site, video, gif) in headless Chromium, rebuilds it in our stack, records the copy and compares frame by frame (timing, easing, pixels). Landed whole as a skill; closes need N40."
+  phase: 3
+  replaces_what: "nothing; no measured motion comparison existed"
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261130-0946_intake-batch-47-ui-video-marketing-skills-and-git-search/targets/T01-reanimate.md"
+  falsifier: "First real use on a Kokpit :8900 animation produces a compare report with PASS (docs/needs-probes/N40.sh exit 0); otherwise drop the skill."
+  falsifier_result: "INSTRUMENT CHECK ONLY 2026-11-30: own test page, identical clone 0.48% PASS, 1400ms-linear clone 5.77% FAIL. Real-use result pending."
+  landed_at: "~/.claude/skills/reanimate (SKILL.md + source:/license: keys, scripts, references, LICENSE)"
+
+maintained_by: individual
+upstream_head: 3f7a55a2986a84ca2173e86ee9127eefe31d046d
+upstream_head_date: 2026-10-31
+last_verified: 2026-11-30
+added_by: intake-batch-47
+added_reason: "mic 2026-11-30: best UI tools first (batch 47, seam #mm8)"

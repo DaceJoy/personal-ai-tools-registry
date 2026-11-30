@@ -1,0 +1,19 @@
+tool_id: reanimate
+detected_by: intake-batch-47
+detected_date: 2026-11-30
+
+primary_category: ui
+additional_categories: [testing]
+
+keywords:
+  - UI animation
+  - motion clone
+  - frame comparison
+
+use_cases:
+  - "Verify a Kokpit or client-surface animation matches its reference, with numbers"
+
+tags:
+  phase: [3]
+  type: [harvest-source]
+added_reason: "mic 2026-11-30: best UI tools first (batch 47, seam #mm8)"
