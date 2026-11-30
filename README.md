@@ -83,13 +83,13 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | Tool | Last verified | Pin (`upstream_head`) | Phase | Status |
 |------|--------------|----------------------|-------|--------|
 | [PAI](tools/pai/meta.yaml) | 2026-11-01 | `b7efec97` | 1 | ✅ active |
-| [everything-claude-code](tools/everything-claude-code/meta.yaml) | 2026-11-01 | `b38be6a7` | 1 | ✅ active |
-| [agentshield](tools/agentshield/meta.yaml) | 2026-11-01 | `b0891303` | 1 | ✅ active |
+| [everything-claude-code](tools/everything-claude-code/meta.yaml) | 2026-11-01 | `b38be6a7` | 1 | 👀 watch |
+| [agentshield](tools/agentshield/meta.yaml) | 2026-11-01 | `b0891303` | 1 | 👀 watch |
 | [code-review-graph](tools/code-review-graph/meta.yaml) | 2026-11-01 | `d72e8fbf` | 1 | ✅ active |
 | [pytest-timeout](tools/pytest-timeout/meta.yaml) | 2026-11-27 | `ddabc934` | 1 | ✅ active |
-| [gstack](tools/gstack/meta.yaml) | 2026-11-01 | `f7397563` | 1 | ✅ active |
-| [qdrant](tools/qdrant/meta.yaml) | 2026-11-01 | `222b2e44` | 2 | ✅ active |
-| [docling](tools/docling/meta.yaml) | 2026-11-01 | `26a5bcfd` | 2 | ✅ active |
+| [gstack](tools/gstack/meta.yaml) | 2026-11-01 | `f7397563` | 1 | 👀 watch |
+| [qdrant](tools/qdrant/meta.yaml) | 2026-11-01 | `222b2e44` | 2 | 👀 watch |
+| [docling](tools/docling/meta.yaml) | 2026-11-01 | `26a5bcfd` | 2 | 👀 watch |
 | [bge-m3](tools/bge-m3/meta.yaml) | 2026-11-01 | `897baa67` | 2 | 👀 watch |
 | [mcp-obsidian](tools/mcp-obsidian/meta.yaml) | 2026-11-01 | `5ee0b84f` | 2 | 👀 watch |
 | [splade](tools/splade/meta.yaml) | 2026-11-01 | `8dcd33a0` | 2 | 👀 watch |

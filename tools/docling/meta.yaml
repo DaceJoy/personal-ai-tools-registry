@@ -1,7 +1,7 @@
 tool_id: docling
 display_name: Docling
 category: document-ingest
-status: active
+status: watch  # demoted from active 2026-11-30 (FamilyPAI W403): no caller on any household host
 type: infrastructure
 
 source:
