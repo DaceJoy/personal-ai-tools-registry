@@ -34,5 +34,7 @@ last_verified: 2026-11-01
 runs_on:
   - at: "lxc122: docker image tyrrrz/discordchatexporter 2.48 (1a49275c01d5); discord-export.timer installed DISABLED until FamilyPAI thread 20261122-112526 enables it"
     probe: {kind: docker-image, host: lxc122, name: tyrrrz/discordchatexporter, version: "2.48"}
+  - at: "lxc122: discord-export.timer unit installed (DISABLED until FamilyPAI thread 20261122-112526 enables it)"
+    probe: {kind: unit, host: lxc122, name: discord-export.timer}
 added_by: manual
 added_reason: "T22 grill + DISCORD-SPEC.md (S8): ADOPT as a dependency (Docker image); the household WRAPPER (DISCORD-SPEC.md) supplies the proactive pacing the tool itself does not have"

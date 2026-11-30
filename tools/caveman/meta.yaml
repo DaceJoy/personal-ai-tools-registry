@@ -38,3 +38,5 @@ added_reason: "T19b grill (S7, orphan from S3a): HARVEST the skill-only Say-less
 runs_on:
   - at: "cc-host: ~/.claude/skills/caveman + caveman-compress @70f4f34e (skill-only; CLI/proxy NOT installed)"
     probe: {kind: skill, host: cc-host, name: caveman}
+  - at: "cc-host: ~/.claude/skills/caveman-compress (same harvest @70f4f34e)"
+    probe: {kind: skill, host: cc-host, name: caveman-compress}
