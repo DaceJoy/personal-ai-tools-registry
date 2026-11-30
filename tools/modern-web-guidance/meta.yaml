@@ -1,0 +1,30 @@
+tool_id: modern-web-guidance
+display_name: GoogleChrome/modern-web-guidance (current web-platform guides for coding agents)
+category: ui
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/GoogleChrome/modern-web-guidance
+  docs: https://developer.chrome.com/docs/modern-web-guidance
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Apache-2.0, 210 guides on HTML, CSS, JS, forms, a11y, performance and UI components with a search/retrieve CLI (npm modern-web-guidance 1.0.2). Landed adapted and pinned: wrapper ~/.local/bin/mwg runs it under bun with telemetry off (upstream sends the search text to Google), skill at ~/.claude/skills/modern-web-guidance. The chrome-extensions skill is not taken."
+  phase: 3
+  replaces_what: "nothing; UI code was written from training-weight patterns with no current platform reference"
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261130-0946_intake-batch-47-ui-video-marketing-skills-and-git-search/targets/T04-modern-web-guidance.md"
+  falsifier: "A guide-driven review of a real Kokpit control finds at least one deviation confirmed by reading the code; otherwise drop."
+  falsifier_result: "INSTRUMENT CHECK 2026-11-30: toast in process-map.html, 2 confirmed (no live region, failures vanish after 3.6 s), handed to the Kokpit owner; builder-selected target, 6 of 6 known-answer searches hit."
+  landed_at: "~/.claude/skills/modern-web-guidance + ~/.local/share/modern-web-guidance (npm 1.0.2, --ignore-scripts) + ~/.local/bin/mwg"
+
+maintained_by: organization
+upstream_head: 2b4aa13a72dd47cd135b06ce5abfccd92e19b24f
+upstream_head_date: 2026-11-23
+last_verified: 2026-11-30
+added_by: intake-batch-47
+added_reason: "mic 2026-11-30: modern-web-guidance as another UI tool, globally (batch 47, seam #mm0)"
