@@ -59,6 +59,9 @@ last_verified: <date>
 runs_on:                       # where the household RUNS it; omit if installed nowhere. A new
   - "<host>: <how>, <version>" # upstream release raises an alarm only for entries carrying this
                                # (status: active is not that proxy -- 6 of 9 ran nowhere, 2026-11-23)
+                               # REQUIRED when status: active (active = a service we run, rubric ADOPT);
+                               # pre-commit scripts/check-status.py refuses an active entry without it
+                               # (7 of 10 lacked it, 5 ran nowhere, 2026-11-30). watch + runs_on is legal.
 harvested_elements:            # only for a HARVEST/ADOPT/PILOT verdict; omit otherwise
   elements:                    # element grain (FamilyPAI FIT-MATRIX.md); 32 of 83 entries carry the
                                # block but only 1 carries elements: (2026-11-29) -- add it on next touch

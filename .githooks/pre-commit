@@ -3,6 +3,9 @@
 # scripts/git-hooks and ships via familypai-core. Activate: git config core.hooksPath .githooks
 # household-pre-commit.sh = shared-index gate (BLOCKING: a commit naming no paths takes every session's stage;
 # commit with `git commit -m ... -- <paths>`) + format/lint ratchet (WARN). Older checkouts without it: ratchet only.
+# Registry-local schema rule, BLOCKING, runs first because the dispatch below execs (FamilyPAI W403, 2026-11-30):
+# a staged `status: active` entry must name a runs_on: host.
+python3 "$(git rev-parse --show-toplevel)/scripts/check-status.py" --staged || exit 1
 for d in "${PAI_GIT_HOOKS_DIR:-}" "$HOME/code/active/familypai-core/scripts/git-hooks" \
          "$HOME/code/active/FamilyPAI/scripts/git-hooks"; do
   [ -n "$d" ] && [ -x "$d/household-pre-commit.sh" ] && exec "$d/household-pre-commit.sh"
