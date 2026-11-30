@@ -36,4 +36,5 @@ added_reason: "T19b grill (S7, orphan from S3a): HARVEST the skill-only Say-less
 # runs_on: where the household RUNS this tool, measured (host: how, version). Non-empty = a release
 # since last_verified is an ALARM (registry-fact-probe), not queue churn. Measured 2026-11-23 via ssh/pip/skills.
 runs_on:
-  - "cc-host: ~/.claude/skills/caveman + caveman-compress @70f4f34e (skill-only; CLI/proxy NOT installed)"
+  - at: "cc-host: ~/.claude/skills/caveman + caveman-compress @70f4f34e (skill-only; CLI/proxy NOT installed)"
+    probe: {kind: skill, host: cc-host, name: caveman}

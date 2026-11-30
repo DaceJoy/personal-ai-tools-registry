@@ -31,6 +31,7 @@ upstream_head: ddabc934535081a5bf9ba7c9ca5b494aeaf8f665
 upstream_head_date: 2025-05-05
 last_verified: 2026-11-27
 runs_on:
-  - "cc-host: pip --user pytest-timeout 2.4.0 (FamilyPAI pytest.ini timeout = 120)"
+  - at: "cc-host: pip --user pytest-timeout 2.4.0 (FamilyPAI pytest.ini timeout = 120)"
+    probe: {kind: pip, host: cc-host, name: pytest-timeout, version: "2.4.0"}
 added_by: manual
 added_reason: "FamilyPAI intake T01-pytest-timeout (thread 20261127-175223 item T2): ADOPT, E1-E3 DEPEND, closes N38; falsifier = known-answer hang test named FAILED, sibling runs, 0 orphans"

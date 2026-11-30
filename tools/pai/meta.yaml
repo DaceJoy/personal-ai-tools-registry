@@ -64,4 +64,5 @@ added_reason: "Foundation of this project"
 # runs_on: where the household RUNS this tool, measured (host: how, version). Non-empty = a release
 # since last_verified is an ALARM (registry-fact-probe), not queue churn. Measured 2026-11-23 via ssh/pip/skills.
 runs_on:
-  - "cc-host: ~/.claude/PAI (Algorithm v3.13.0, household fork of the upstream layout)"
+  - at: "cc-host: ~/.claude/PAI (Algorithm v3.13.0, household fork of the upstream layout)"
+    probe: {kind: path, host: cc-host, name: ~/.claude/PAI}
