@@ -134,6 +134,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [editonny](tools/editonny/meta.yaml) | 2026-10-21 | `49714f2fba6e` | 3 | 👀 watch |
 | [emilkowalski/skills](tools/emilkowalski-skills/meta.yaml) | 2026-11-04 | `c8a79627b59d` | 3 | 👀 watch |
 | [NiazMorshed2007/reanimate](tools/reanimate/meta.yaml) | 2026-11-30 | `3f7a55a2986a` | 3 | 👀 watch |
+| [google-labs-code/design.md](tools/design-md/meta.yaml) | 2026-11-30 | `db977b3c1d1f` | 3 | 👀 watch |
 | [GSAP core + Flip](tools/gsap/meta.yaml) | 2026-11-16 | `5e6c35ff8eed` | 3 | 🧪 experimental |
 | [React Bits](tools/react-bits/meta.yaml) | 2026-11-16 | `cf2801031f07` | 3 | 👀 watch |
 | [CanvasAnvil](tools/canvasanvil/meta.yaml) | 2026-11-04 | `27f1aea1b8a7` | 3 | 👀 watch |
