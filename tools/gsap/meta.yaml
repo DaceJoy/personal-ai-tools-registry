@@ -27,7 +27,7 @@ pinned_version: "3.15.1"
 harvested_elements:
   verdict_file: "familypai:intake target T01-gsap (frontend-stack intake, 2026-11-15)"
   falsifier: "On the process map's demo and worst fixtures: after a hand move every re-flowed card animates and lands within 0.6 px of its layout rect; a second move mid-flight lands too; the built page still carries the GSAP licence header twice. GSAP is kept only if the hand-rolled WAAPI variant fails one of the first two and Flip passes."
-  falsifier_result: "not run -- pilot not started"
+  falsifier_result: "2026-12-01: native hand-rolled tween passed (1)(2)(5) in real time (FamilyPAI 191c3eced, film reflow + reflow-hold: max one-frame jump 23.6-30.8 px, >= 2 glide frames per card, landed within 0.6 px, a press on a flying card continues; planted teleport fails 99-104 px; rAF p95 16.8 ms on huge/worst). GSAP Flip not adopted, comparator not run."
 
 install:
   hint: "npm i gsap@3.15.1 (exact pin), inline dist/gsap.min.js and dist/Flip.min.js unmodified at build time; no CDN"
