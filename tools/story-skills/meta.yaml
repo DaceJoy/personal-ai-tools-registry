@@ -1,0 +1,28 @@
+tool_id: story-skills
+display_name: danjdewhurst/story-skills (fiction skills with a continuity engine)
+category: skill-packs
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/danjdewhurst/story-skills
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Fiction-writing skills. Ideas only: continuity-engine shape (structured state vs prompt-only consistency). No household surface writes fiction; hosted-app upsell is the one egress path."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T03-story-skills-danjdewhurst.md"
+  licence_spdx: "MIT"
+
+maintained_by: individual
+upstream_head: 929d6a598de2d9ca9ae30bf85051b78a31d0a81b
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

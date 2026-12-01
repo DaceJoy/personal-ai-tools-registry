@@ -1,0 +1,17 @@
+tool_id: story-skills
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: skill-packs
+additional_categories: []
+
+keywords:
+  - fiction skills
+  - continuity
+
+use_cases:
+  - "See T03 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

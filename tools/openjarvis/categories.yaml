@@ -1,0 +1,17 @@
+tool_id: openjarvis
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: agent-frameworks
+additional_categories: []
+
+keywords:
+  - local ai
+  - data boundary report
+
+use_cases:
+  - "See T12 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

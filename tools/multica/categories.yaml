@@ -1,0 +1,17 @@
+tool_id: multica
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: agent-orchestration
+additional_categories: []
+
+keywords:
+  - agent board
+  - task assignment
+
+use_cases:
+  - "See T20 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

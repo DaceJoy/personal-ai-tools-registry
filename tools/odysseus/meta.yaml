@@ -1,0 +1,28 @@
+tool_id: odysseus
+display_name: odysseus-dev/odysseus (self-hosted agent workspace)
+category: security-scanning
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/odysseus-dev/odysseus
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "AGPL: inspiration only. Product IGNORE[goal]; THREAT_MODEL.md is the value. Idea kept (worklist L1): a run that read untrusted text needs separate approval before outward effects."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T18-odysseus.md"
+  licence_spdx: "AGPL-3.0"
+
+maintained_by: individual
+upstream_head: d88c0a52234bb034af275f148515874a4e7ed5e7
+upstream_head_date: 2026-11-29
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

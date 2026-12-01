@@ -1,0 +1,17 @@
+tool_id: wickline
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: charts
+additional_categories: []
+
+keywords:
+  - charting
+  - bad print clipping
+
+use_cases:
+  - "See T01 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

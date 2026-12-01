@@ -1,0 +1,28 @@
+tool_id: raea
+display_name: shinyobjectz/raea (video engine with a Stop-hook done gate)
+category: video
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/shinyobjectz/raea
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Engine itself IGNORE[goal]. Two ideas, inspiration only: done decided in code at the Stop hook (cap plus stall), and gates earn power by calibration on human labels. No verbatim line may be copied."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T15-raea.md"
+  licence_spdx: "FSL-1.1-ALv2 (source-available, not OSI)"
+
+maintained_by: individual
+upstream_head: 313ac8ab832ef7a99b6e187c6d48e8f41778a280
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

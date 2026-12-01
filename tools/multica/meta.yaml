@@ -1,0 +1,28 @@
+tool_id: multica
+display_name: multica-ai/multica (agent task board)
+category: agent-orchestration
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/multica-ai/multica
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Competing control plane (assign, run, cost per issue); our task queue, Kokpit and Paperclip already carry it. One idea kept. Licence restricts hosting and UI branding."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T20-multica.md"
+  licence_spdx: "NOASSERTION (Apache-2.0 plus additional conditions; ee dirs commercial)"
+
+maintained_by: individual
+upstream_head: 1fe02b80bda83e8fdc26d20c9c332d7520900a70
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

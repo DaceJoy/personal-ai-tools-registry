@@ -1,0 +1,17 @@
+tool_id: elephant-goldfish-model
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: agent-orchestration
+additional_categories: []
+
+keywords:
+  - review rounds
+  - cold reader
+
+use_cases:
+  - "See T19 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

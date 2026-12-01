@@ -1,0 +1,28 @@
+tool_id: elephant-goldfish-model
+display_name: google/elephant-goldfish-model (cold-reader review agents)
+category: agent-orchestration
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/google/elephant-goldfish-model
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Reviewer swarm plus synthesizer; the swarm contradicts serial-by-default (IGNORE[decision]). Two ideas for I-rows (worklist L2): bounded review rounds with an explicit not-run state."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T19-elephant-goldfish-model.md"
+  licence_spdx: "Apache-2.0"
+
+maintained_by: individual
+upstream_head: d306fb1fe813115d2ee5da11abb3fc949f4962ee
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

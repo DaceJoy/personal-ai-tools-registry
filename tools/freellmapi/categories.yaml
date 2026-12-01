@@ -1,0 +1,18 @@
+tool_id: freellmapi
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: agent-orchestration
+additional_categories: []
+
+keywords:
+  - free llm
+  - delegation
+  - tool call rescue
+
+use_cases:
+  - "See T07 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

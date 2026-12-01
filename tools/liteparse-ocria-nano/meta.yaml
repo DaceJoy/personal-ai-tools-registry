@@ -1,0 +1,28 @@
+tool_id: liteparse-ocria-nano
+display_name: LlamaIndex LiteParse + OCRia-nano-1 (OCR backend)
+category: document-ingest
+status: watch
+type: harvest-source
+
+source:
+  github: null
+  docs: https://developers.llamaindex.ai/liteparse/guides/ocria-nano/
+  pypi: liteparse
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Does not replace our tesseract eng+pol leg on evidence held (no better Polish diacritics, --ocr-language ignored, restrictive weights licence). Trigger: a real quarantined scan failing on diacritics or tables -> rerun the comparison against the production tesseract 5.3.0 pack on LXC122."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T05-liteparse-ocria-nano.md"
+  licence_spdx: "Apache-2.0 (code wheel); weights: modified AI Pubs Open RAIL-M"
+
+maintained_by: individual
+upstream_head: null
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

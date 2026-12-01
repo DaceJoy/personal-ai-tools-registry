@@ -1,0 +1,28 @@
+tool_id: storytelling-skills
+display_name: yaxeen/storytelling-skills (short-form marketing skills)
+category: skill-packs
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/yaxeen/storytelling-skills
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Short-form marketing skills. Ideas only, noted for the investor-deck generator; its rules (no data no audit, ask at most 2 questions) duplicate ours."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T04-storytelling-skills-yaxeen.md"
+  licence_spdx: "MIT"
+
+maintained_by: individual
+upstream_head: 24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f
+upstream_head_date: 2026-07-16
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

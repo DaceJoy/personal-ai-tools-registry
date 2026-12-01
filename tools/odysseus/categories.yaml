@@ -1,0 +1,17 @@
+tool_id: odysseus
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: security-scanning
+additional_categories: []
+
+keywords:
+  - threat model
+  - untrusted text approval
+
+use_cases:
+  - "See T18 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

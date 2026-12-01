@@ -1,0 +1,28 @@
+tool_id: openjarvis
+display_name: open-jarvis/OpenJarvis (local-AI agent framework)
+category: agent-frameworks
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/open-jarvis/openjarvis
+  docs: https://open-jarvis.github.io/OpenJarvis/
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Broad local-AI framework; we route all inference through one proxy, so IGNORE[goal]. One idea kept: a content-blind data-boundary report. The docs site (T11) is the same project; its served installer is built from docs/gen_install_script.py."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T12-openjarvis-repo.md"
+  licence_spdx: "Apache-2.0"
+
+maintained_by: individual
+upstream_head: b70395464f69dab93b7c901bf2bf1745f529906a
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

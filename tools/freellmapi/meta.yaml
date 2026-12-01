@@ -1,0 +1,28 @@
+tool_id: freellmapi
+display_name: tashfeenahmed/freellmapi (free-tier LLM key pool)
+category: agent-orchestration
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/tashfeenahmed/freellmapi
+  docs: null
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Pool of free-tier LLM keys behind one endpoint. Not installed (needs provider keys). Gave the delegation-by-data-class table (what may leave to a free endpoint) and one separable idea: tool-call-rescue.ts."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261201-1255_intake-batch-48-ocr-charts-story-video-agents-and-repo-harvest/targets/T07-freellmapi.md"
+  licence_spdx: "MIT"
+
+maintained_by: individual
+upstream_head: 3871379c4d419ce2b1e02c45c6ee14243e783bcf
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-02
+added_by: intake-batch-48
+added_reason: "mic 2026-12-01: batch 48 (seam handle in the batch thread), WATCH"

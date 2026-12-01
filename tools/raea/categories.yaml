@@ -1,0 +1,18 @@
+tool_id: raea
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: video
+additional_categories: []
+
+keywords:
+  - done gate
+  - stall cap
+  - calibration
+
+use_cases:
+  - "See T15 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

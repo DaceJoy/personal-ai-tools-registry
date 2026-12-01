@@ -1,0 +1,17 @@
+tool_id: storytelling-skills
+detected_by: intake-batch-48
+detected_date: 2026-12-02
+
+primary_category: skill-packs
+additional_categories: []
+
+keywords:
+  - storytelling
+  - retention audit
+
+use_cases:
+  - "See T04 in batch-48 targets"
+
+tags:
+  phase: [3]
+  type: [harvest-source]
