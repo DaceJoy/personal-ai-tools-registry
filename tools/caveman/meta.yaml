@@ -28,15 +28,15 @@ install:
 
 maintained_by: community-individual
 upstream_fork: null
-upstream_head: 70f4f34e834893ea9af9f4fc6022266bd56d18b1
-upstream_head_date: 2026-11-22
-last_verified: 2026-11-23   # re-read v4.1.0..v4.2.0; skills/caveman-compress upgraded 9b68f7ed -> 70f4f34e (credential refusal), skills/caveman unchanged upstream
+upstream_head: 35c0b3066f039a5e49f07faec2585270da15e37f
+upstream_head_date: 2026-11-30
+last_verified: 2026-12-02   # re-read v4.2.0..v5.1.0 (release = proxy/engine trim-2, not installed); skills/caveman-compress upgraded 70f4f34e -> 35c0b306 (validate_numbers), skills/caveman byte-identical
 added_by: manual
 added_reason: "T19b grill (S7, orphan from S3a): HARVEST the skill-only Say-less/Read-less install and /caveman-compress; full CLI/proxy/cloud surface stays WATCH/IGNORE pending a dedicated supply-chain review"
 # runs_on: where the household RUNS this tool, measured (host: how, version). Non-empty = a release
 # since last_verified is an ALARM (registry-fact-probe), not queue churn. Measured 2026-11-23 via ssh/pip/skills.
 runs_on:
-  - at: "cc-host: ~/.claude/skills/caveman + caveman-compress @70f4f34e (skill-only; CLI/proxy NOT installed)"
+  - at: "cc-host: ~/.claude/skills/caveman @9b68f7ed (= v5.1.0 bytes) + caveman-compress @35c0b306 (skill-only; CLI/proxy NOT installed)"
     probe: {kind: skill, host: cc-host, name: caveman}
-  - at: "cc-host: ~/.claude/skills/caveman-compress (same harvest @70f4f34e)"
+  - at: "cc-host: ~/.claude/skills/caveman-compress (upgraded 2026-12-02 @35c0b306, v5.1.0)"
     probe: {kind: skill, host: cc-host, name: caveman-compress}
