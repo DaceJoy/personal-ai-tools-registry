@@ -16,7 +16,7 @@ relevance_to_personalai:
   replaces_what: "census6 (I18), blind at ~1 % recall, is replaced by the N39 correction census"
   alternatives:
     - "YujunZhou/tellonce (MIT, corrections -> rules + runtime checks via hooks; not graded)"
-    - "BayramAnnakov/claude-reflect (MIT; not graded)"
+    - "BayramAnnakov/claude-reflect (MIT; REJECT 2026-12-03, familypai:MEMORY/WORK/20261128-102535_intake-tellonce-and-claude-reflect-correction-to-runtime-che/targets/T02-claude-reflect.md)"
 
 harvested_elements:
   verdict_file: "familypai:MEMORY/WORK/20261128-013414_intake-one-skill-to-rule-them-all/targets/one-skill.md"
