@@ -1,0 +1,20 @@
+tool_id: tellonce
+detected_by: intake-tellonce-and-claude-reflect-correction-to-runtime-che
+detected_date: 2026-12-03
+
+primary_category: agent-skills
+additional_categories: [self-improvement]
+
+keywords:
+  - user corrections
+  - runtime enforcement
+  - stop hook
+  - rule compiler
+
+use_cases:
+  - "Turning a user correction into a scoped rule with exact-quote evidence (FamilyPAI I18)"
+  - "Compiling a held rule into a staged runtime check (FamilyPAI I47)"
+
+tags:
+  phase: [2]
+  type: [harvest-source]

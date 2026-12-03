@@ -160,6 +160,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [One Skill to Rule Them All (task-observer)](tools/one-skill-to-rule-them-all/meta.yaml) | 2026-11-27 | `48a5ee904be7` | 2 | 👀 watch |
 | [Skills For Real Engineers (mattpocock/skills)](tools/mattpocock-skills/meta.yaml) | 2026-11-27 | `bbadaa631c37` | 2 | 👀 watch |
 | [Inkling 2 Mini (thinkingmachines)](tools/inkling-2-mini/meta.yaml) | 2026-11-28 | `c9d028302cd0` | 3 | 👀 watch |
+| [TellOnce (YujunZhou)](tools/tellonce/meta.yaml) | 2026-12-03 | `e92cdcc3b917` | 2 | 👀 watch |
 | [Cloudflare R2](tools/cloudflare-r2/meta.yaml) | 2026-11-29 | `-` (service, no repo) | 3 | 👀 watch |
 
 > The 11 rows from PAI through `polish-splade` are the pre-existing entries (verified 2026-11-01

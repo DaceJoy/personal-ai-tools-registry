@@ -1,0 +1,26 @@
+tool_id: tellonce
+display_name: TellOnce (YujunZhou)
+category: agent-skills
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/YujunZhou/tellonce
+  docs: https://arxiv.org/abs/2606.13174
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "Hook plugin (MIT) for Claude Code, Codex and Copilot CLI that records user corrections and claims to enforce them (TRACE paper, arXiv 2606.13174). Not installed: the shipped build sends every user turn to the CLI model by default, its deterministic Stop block ships with no rules and its LLM judge is log-only; the paper's rule compiler (lib/execution_support.py) has no caller on the hook path at e92cdcc. Ideas kept: quote-validated correction interpretation (FamilyPAI I18), rule -> staged check compiler (I47). Re-grilled when the compiler is wired (trigger tellonce-compiler-wired)."
+  phase: 2
+  replaces_what: null
+  alternatives:
+    - "BayramAnnakov/claude-reflect (MIT; graded next in the same FamilyPAI thread)"
+    - "YujunZhou/TRACE_exp (the paper's experiment code; not graded)"
+
+maintained_by: individual
+upstream_head: e92cdcc3b917baa163b15a267c9a48acfad9f72f
+upstream_head_date: 2026-12-03
+last_verified: 2026-12-03
+added_by: intake-tellonce-and-claude-reflect-correction-to-runtime-che
+added_reason: "mic 2026-11-28: grill TellOnce and claude-reflect, TellOnce first, comparative FIT (seam handle #mco); verdict familypai:MEMORY/WORK/20261128-102535_intake-tellonce-and-claude-reflect-correction-to-runtime-che/targets/T01-tellonce.md"
