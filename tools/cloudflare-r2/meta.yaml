@@ -27,6 +27,7 @@ maintained_by: company-cloudflare
 upstream_fork: null
 upstream_head: null
 upstream_head_date: null
+upstream_pin_exempt: hosted-service-no-versioned-artifact
 last_verified: 2026-11-29
 added_by: manual
 added_reason: "WA task 9f4a4fc9 (free SaaS stack); graded WATCH by FamilyPAI intake batch 44: no fit for CostPrism, ai-tutor or LibreChat; 411 G Data1T costs about 6 USD/month (free tier 10 GB, egress free; pricing page dateModified 2026-10-30). Verdict: familypai:MEMORY/WORK/20261118-173630_intake-link-batch-44-wa-links-of-2026-11-18-plus-the-free-sa/targets/SAAS-5.md"

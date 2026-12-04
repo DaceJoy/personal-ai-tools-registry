@@ -21,7 +21,7 @@ harvested_elements:
   licence_spdx: "Apache-2.0 (code wheel); weights: modified AI Pubs Open RAIL-M"
 
 maintained_by: individual
-upstream_head: null
+upstream_head: pypi:liteparse==2.21.5
 upstream_head_date: 2026-12-01
 last_verified: 2026-12-02
 added_by: intake-batch-48
