@@ -1,0 +1,41 @@
+tool_id: fframes
+display_name: fframes (Rust programmatic video, one SVG tree per frame)
+category: video
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/dmtrKovalenko/fframes
+  docs: https://docs.rs/fframes
+  pypi: null
+  docker: null
+
+relevance_to_personalai:
+  use_case: "MIT Rust video framework: each frame is an SVG tree (usvgr/svgr 0.50.3, MPL-2.0) rasterised by Skia or svgr and encoded by FFmpeg, no browser; ships agent checking commands (inspect, strip, onion, inspect --pops). Candidate replacement for the Remotion engine of the ai-tutor lesson video and trading-quant video_gen. Nothing taken: speed is not a named requirement there and our mermaid figures lose every label in its text path."
+  phase: 3
+  replaces_what: null
+  alternatives: [hyperframes]
+
+highlights:
+  - "ai-tutor pilot 2026-12-05 (FamilyPAI 20261204-123204 GRILL.md 'B14g G3 grill'): production mermaid figure (8 foreignObject labels) -> 0 labels, usvgr 0.50.3 has no foreignObject"
+  - "with mermaid htmlLabels:false its CPU stack drew 8/8 labels with Polish diacritics; 3.9% of glyph pixels differ by >64 vs Chrome (antialiasing); drop shadows lost; 3/8 labels broke mid-word at default wrap"
+  - "fontdb default sans-serif Arial absent on the CC host -> 0 labels with no error until a family is set (evidence on FamilyPAI NEEDS I28)"
+  - "full example build needs nasm, libclang, alsa and vulkan headers, pkg-config -> UNTESTED without root"
+  - "speed: Remotion renders a 330 s lesson segment in ~1 min at concurrency 4; web reruns 2026: 31x on one synthetic scene without encoder, 2.9x on a 30 s M1 scene with agent build time 2.1x longer"
+  - "elements stored as ideas: pop scan (renderer/continuity.rs) on NEEDS I24, missing-font report (cli.rs inspect) on I28"
+  - "re-examined by trigger fframes-recheck (ai-tutor thread, 2027-03-05): a named render-time requirement, a foreignObject/HTML text path, or a root-free build"
+
+install:
+  hint: "not installed; read at a pinned commit via gh api; CPU stack built user-space for the pilot only (/tmp)"
+  docs_url: https://docs.rs/fframes
+  arm64_support: null
+
+verdict_source: familypai:MEMORY/WORK/20261205-0959_intake-batch-49-github-seam-queue-wa-and-cc/targets/T12-fframes.md
+
+maintained_by: individual
+upstream_fork: null
+upstream_head: f6cb167969682b43133459b13e24a21341a79e4d
+upstream_head_date: 2026-12-05
+last_verified: 2026-12-05
+added_by: intake-batch-49
+added_reason: "mic 2026-12-05 handed #pf7 to the ai-tutor thread ('proboj tez uzywac' for the lesson video); FIT pilot there, intake verdict WATCH in batch 49 T12"
