@@ -1,0 +1,6 @@
+tool_id: cubesandbox
+categories: [security-scanning]
+keywords: [sandbox, microvm, kvm, e2b, egress-proxy, untrusted-code, isolation]
+use_cases:
+  - "run third-party or agent-generated code in an ephemeral VM with its own kernel"
+  - "egress allowlist with credential injection so the sandbox never holds secrets"

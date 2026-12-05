@@ -1,0 +1,38 @@
+tool_id: cubesandbox
+display_name: Cube Sandbox (Tencent Cloud)
+category: security-scanning
+status: watch
+type: infrastructure
+
+source:
+  github: https://github.com/TencentCloud/CubeSandbox
+  docs: https://github.com/TencentCloud/CubeSandbox/tree/master/docs/guide
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Self-hosted KVM microVM sandbox service (own guest kernel per sandbox, E2B API, L7 egress proxy with credential injection); candidate isolation primitive for running third-party code (N10)"
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+highlights:
+  - "Needs x86_64 + KVM; on our Proxmox node only inside a nested-virt VM (kvm_amd nested=1 measured) -- node 12 GB free of 60"
+  - "Measured 2026-12-05: the household's own bwrap launcher has no caller and landlock is not active in the node kernel, so the comparison is against an unprivileged LXC fence (CT134), not bwrap+landlock"
+  - "Licence: LICENSE file says Apache-2.0 except listed third-party components; GitHub reports NOASSERTION"
+  - "Verdict capped at WATCH: contradicts FOUNDATION section 6 as written; isolation primitive is an L3 decision for mic"
+
+install:
+  hint: "not installed; read at a pinned commit via gh api"
+  docs_url: https://github.com/TencentCloud/CubeSandbox#quick-start
+  arm64_support: false
+
+verdict_source: familypai:MEMORY/WORK/20261205-0959_intake-batch-49-github-seam-queue-wa-and-cc/targets/T02-cubesandbox.md
+
+maintained_by: company-tencent
+upstream_fork: null
+upstream_head: 28ef64349d88ca5059a3b893f969a90a9afcc41f
+upstream_head_date: 2026-12-05
+last_verified: 2026-12-05
+added_by: manual
+added_reason: "Third-party intake batch 49 (#pfd), mic asked whether it beats our bwrap/landlock sandbox and which use cases are interchangeable -- WATCH, decision to mic"

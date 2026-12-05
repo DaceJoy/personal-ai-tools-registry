@@ -1,0 +1,6 @@
+tool_id: icm-architect
+categories: [agent-skills]
+keywords: [agent-workspace, folder-structure, context-scoping, walk-test, stage-contract, markdown-state]
+use_cases:
+  - "design a sequential checked agent workflow as numbered folders with per-stage contracts"
+  - "test that a cold agent can orient and report status from files alone"

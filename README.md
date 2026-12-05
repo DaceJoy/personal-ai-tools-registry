@@ -133,6 +133,8 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [HyperFrames](tools/hyperframes/meta.yaml) | 2026-11-04 | `845bd638a778` | 3 | 👀 watch |
 | [editonny](tools/editonny/meta.yaml) | 2026-10-21 | `49714f2fba6e` | 3 | 👀 watch |
 | [emilkowalski/skills](tools/emilkowalski-skills/meta.yaml) | 2026-11-04 | `c8a79627b59d` | 3 | 👀 watch |
+| [ICM Architect](tools/icm-architect/meta.yaml) | 2026-12-05 | `8bc2f5610d38` | 2 | 👀 watch |
+| [Cube Sandbox](tools/cubesandbox/meta.yaml) | 2026-12-05 | `28ef64349d88` | 3 | 👀 watch |
 | [NiazMorshed2007/reanimate](tools/reanimate/meta.yaml) | 2026-11-30 | `3f7a55a2986a` | 3 | 👀 watch |
 | [google-labs-code/design.md](tools/design-md/meta.yaml) | 2026-11-30 | `db977b3c1d1f` | 3 | 👀 watch |
 | [google-labs-code/stitch-skills](tools/stitch-skills/meta.yaml) | 2026-11-30 | `39e9ba2941c6` | 3 | 👀 watch |

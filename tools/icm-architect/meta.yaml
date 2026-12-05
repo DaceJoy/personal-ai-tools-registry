@@ -1,0 +1,47 @@
+tool_id: icm-architect
+display_name: ICM Architect (Interpretable Context Methodology skill)
+category: agent-skills
+status: watch
+type: skill-pack
+
+source:
+  github: https://github.com/RinDig/icm-architect
+  docs: https://arxiv.org/abs/2603.16021
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Method for folder-structure-as-agent-architecture; measured against our MEMORY/WORK threads: our layout already carries its contracts, status lines and checks, it lacks a tested walk test and an entry-file budget"
+  phase: 2
+  replaces_what: null
+  alternatives: []
+
+highlights:
+  - "Skill + paper, not a runtime; the only code is optional stdlib checkers (links.py, quotes.py, index.py, viz.py)"
+  - "Restructure mode moves files -- NOT for our tree: every resume pointer, deposit and trigger names MEMORY/WORK paths"
+  - "Measured 2026-12-05: CLAUDE.md 263 lines vs its 60-line entry budget; 47% of PRDs carry a STATUS line; 7% of backticked PRD paths do not resolve (upper bound)"
+
+install:
+  hint: "not installed; read at a pinned commit via gh api"
+  docs_url: https://github.com/RinDig/icm-architect/blob/main/SKILL.md
+  arm64_support: true
+
+harvested_elements:
+  elements:
+    - id: E1
+      what: "walk test: a cold agent orients from the entry file + at most 2 reads and states status from disk"
+      disposition: "HARVEST as a protocol (nothing copied): cold-start test of a resume pointer, idea I50"
+      closes: []
+  verdict_file: "familypai:MEMORY/WORK/20261205-0959_intake-batch-49-github-seam-queue-wa-and-cc/targets/T01-icm-architect.md"
+  licence_spdx: "MIT"
+  falsifier: "a cold isolated session given only resume:<PRD> states the BLUF's next action; a PRD whose NEXT-ACTION commit already exists in git log reads stale-BLUF"
+  not_taken: "E2 entry budget = IDEA I49; E3 link resolver = REIMPLEMENT (measure/icm_invariants.py); E4-E6, E8 = IGNORE[dup]; E7 Restructure = IGNORE[decision]"
+verdict_source: familypai:MEMORY/WORK/20261205-0959_intake-batch-49-github-seam-queue-wa-and-cc/targets/T01-icm-architect.md
+
+maintained_by: individual
+upstream_fork: null
+upstream_head: 8bc2f5610d3843b3ffa31a142effe6b6337fef3c
+upstream_head_date: 2026-10-24
+last_verified: 2026-12-05
+added_by: manual
+added_reason: "Third-party intake batch 49 (#pf8), mic asked whether our system is consistent with ICM and whether it beats ours -- measured, HARVEST E1"
