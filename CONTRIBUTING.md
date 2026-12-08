@@ -34,6 +34,8 @@ type: infrastructure | skill-pack | agent-framework | security | embedding
 
 source:
   github: <url or null>        # null if no official GitHub repo
+  github_gone:                 # only when upstream reads GONE (404): {url, since, evidence}; github
+                               # becomes null so the daily probe reads NO_GITHUB instead of re-alarming
   docs: <url>                  # REQUIRED — official documentation
   docker: <image or null>
   pypi: <package or null>

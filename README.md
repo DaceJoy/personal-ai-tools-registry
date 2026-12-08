@@ -113,7 +113,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [LongCat-DeepResearch](tools/longcat-deepresearch/meta.yaml) | 2026-11-01 | `f8d3a99dabba` | 2 | 👀 watch |
 | [Humanizer (blader)](tools/humanizer/meta.yaml) | 2026-11-03 | `0ef9fe5bc357` | 2 | 👀 watch |
 | [OpenWhispr](tools/openwhispr/meta.yaml) | 2026-11-03 | `780448fa331e` | 2 | 👀 watch |
-| [VoiceStudio](tools/voicestudio/meta.yaml) | 2026-11-03 | `5875fa91b844` | 2 | 👀 watch |
+| [VoiceStudio](tools/voicestudio/meta.yaml) | 2026-12-08 | `5875fa91b844` | 2 | deprecated (upstream gone) |
 | [Audio8 TTS](tools/audio8-tts/meta.yaml) | 2026-11-03 | `1d64afcc2da5` | 2 | 👀 watch |
 | [Day Trader skill](tools/day-trader-skill/meta.yaml) | 2026-11-03 | `3d0f4ef6986f` | 3 | 👀 watch |
 | [Kronos](tools/kronos/meta.yaml) | 2026-11-04 | `67b630e67f6a` | 3 | 👀 watch |

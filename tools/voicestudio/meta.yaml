@@ -1,11 +1,15 @@
 tool_id: voicestudio
 display_name: VoiceStudio
 category: text-to-speech
-status: watch
+status: deprecated
 type: harvest-source
 
 source:
-  github: https://github.com/debpalash/VoiceStudio
+  github: null
+  github_gone:
+    url: https://github.com/debpalash/VoiceStudio
+    since: 2026-12-08
+    evidence: "FamilyPAI registry-fact-probe identity GONE 2026-12-07 and 2026-12-08 (HTTP 404); owner account api.github.com/users/debpalash also 404; no fork or clone held. Harvested facts E1/E4 survive in the verdict_file."
   docs: null
   pypi: null
   docker: null
@@ -23,6 +27,6 @@ harvested_elements:
 maintained_by: individual
 upstream_head: 5875fa91b8449c06998ad8394f3af4d6beb68cc9
 upstream_head_date: 2026-11-03
-last_verified: 2026-11-03
+last_verified: 2026-12-08
 added_by: intake-link-batch-1
 added_reason: "Graded in docs/THIRD-PARTY-INTAKE.md batch 1 (mic, 2026-11-03)"
