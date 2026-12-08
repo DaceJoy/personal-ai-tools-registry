@@ -28,7 +28,7 @@ install:
   arm64_support: unknown
 
 maintained_by: community-individual
-upstream_fork: household-mirror:/mnt/tq-bulk2/repo-mirror/_archive/unclecode__crawl4ai.bundle   # W558 O3: full history, weekly, not a GitHub fork
+upstream_fork: household-mirror:unclecode__crawl4ai.bundle   # W558 O3: full history, weekly, not a GitHub fork
 upstream_head: 888299fb5f0b82181897dc0e61bfb4b036f0aea5
 upstream_head_date: 2026-10-26
 last_verified: 2026-11-28   # measured on LXC131: familypai-crawl4ai runs 0.9.6 (image 2026-11-24) = latest release; the 0.9.6 security upgrade routed 2026-11-23 is deployed

@@ -54,7 +54,7 @@ install:
 maintained_by: community-<who> | company | company-<name>
                                # values in live use: community-individual,
                                # community-baai, company, company-ibm, company-naver
-upstream_fork: <url | household-mirror:<bundle path> | null>   # deletion insurance; null = none needed.
+upstream_fork: <url | household-mirror:<owner>__<repo>.bundle | null>   # deletion insurance; null = none needed.
                                # household-mirror = FamilyPAI scripts/repo-mirror.py archive (full history + binaries,
                                # weekly, kept when upstream is gone); a GitHub fork dies with a DMCA on the fork network
 upstream_head: <sha or null>   # the commit this entry was last verified AGAINST (the PIN)
