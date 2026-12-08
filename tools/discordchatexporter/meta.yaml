@@ -27,7 +27,7 @@ install:
   arm64_support: unknown
 
 maintained_by: community-individual
-upstream_fork: null
+upstream_fork: household-mirror:/mnt/tq-bulk2/repo-mirror/_archive/tyrrrz__DiscordChatExporter.bundle   # W558 O3: full history, weekly, not a GitHub fork
 upstream_head: 14ee1f64906c5791730053edb181f294a18712cd
 upstream_head_date: 2026-11-01
 last_verified: 2026-11-01

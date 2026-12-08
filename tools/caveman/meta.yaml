@@ -27,7 +27,7 @@ install:
   arm64_support: unknown
 
 maintained_by: community-individual
-upstream_fork: null
+upstream_fork: household-mirror:/mnt/tq-bulk2/repo-mirror/_archive/JuliusBrussee__caveman.bundle   # W558 O3: full history, weekly, not a GitHub fork
 upstream_head: 35c0b3066f039a5e49f07faec2585270da15e37f
 upstream_head_date: 2026-11-30
 last_verified: 2026-12-02   # re-read v4.2.0..v5.1.0 (release = proxy/engine trim-2, not installed); skills/caveman-compress upgraded 70f4f34e -> 35c0b306 (validate_numbers), skills/caveman byte-identical

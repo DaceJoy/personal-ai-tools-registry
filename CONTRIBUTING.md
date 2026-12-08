@@ -54,7 +54,9 @@ install:
 maintained_by: community-<who> | company | company-<name>
                                # values in live use: community-individual,
                                # community-baai, company, company-ibm, company-naver
-upstream_fork: <url or null>   # a fork we keep as deletion insurance; null = none needed
+upstream_fork: <url | household-mirror:<bundle path> | null>   # deletion insurance; null = none needed.
+                               # household-mirror = FamilyPAI scripts/repo-mirror.py archive (full history + binaries,
+                               # weekly, kept when upstream is gone); a GitHub fork dies with a DMCA on the fork network
 upstream_head: <sha or null>   # the commit this entry was last verified AGAINST (the PIN)
 upstream_head_date: <date>     # that commit's date -- drift is measured from these two
 last_verified: <date>
@@ -133,7 +135,9 @@ What ACTUALLY runs, as of 2026-11-01:
 - `status: deprecated` when a tool is no longer maintained or superseded. A fork of ours being
   stale is OUR failure, not upstream's, and is never grounds for deprecating an entry.
 - Tools with `maintained_by: company*` are not forked (low deletion risk)
-- Tools with `maintained_by: community*` should have a fork in the parent PersonalAI account.
+- Tools with `maintained_by: community*` that we RUN (`runs_on`) carry deletion insurance in `upstream_fork`: a
+  household mirror (FamilyPAI `scripts/repo-mirror.py archive`, weekly, liveness row repo-mirror-archive-ok) or a fork in
+  the parent PersonalAI account. The mirror survives a takedown that removes a whole GitHub fork network (W558, 2026-12-08).
   Creating that fork is not the end of the job: 5 forks were created 2026-04-08/16 and never
   pushed to again, while this README claimed "Fork sync is automated monthly". A fork protects
   against deletion; only the feed above protects against drift.
