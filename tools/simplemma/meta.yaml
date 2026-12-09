@@ -1,7 +1,7 @@
 tool_id: simplemma
 display_name: simplemma (adbar)
 category: document-ingest
-status: experimental
+status: active
 type: library
 
 source:
@@ -39,3 +39,6 @@ harvested_elements:
       closes: [N41]
 added_by: manual
 added_reason: "FamilyPAI intake T01-simplemma (thread 20261209-094216): PILOT, E1 DEPEND, closes N41; trial = ai-tutor B32g-b2 swap, flips to active with runs_on when it passes"
+runs_on:
+  - at: "cc-host: pip --user simplemma 2.0.0, low_memory=True (ai-tutor storyboard.py header grounding, B32g-b2)"
+    probe: {kind: pip, host: cc-host, name: simplemma, version: "2.0.0"}
