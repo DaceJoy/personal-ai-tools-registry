@@ -1,0 +1,15 @@
+tool_id: simplemma
+detected_by: manual
+detected_date: 2026-12-09
+
+primary_category: document-ingest
+additional_categories: []
+
+use_cases:
+  - "Polish lemma lookup for the ai-tutor header grounding check"
+
+tags:
+  phase: [1]
+  type: [library]
+  maintained_by: individual
+  grill_program: "20261209-094216_intake-simplemma-polish-lemmatizer-for-the-tutor-header-chec"

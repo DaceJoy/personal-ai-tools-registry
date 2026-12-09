@@ -1,0 +1,41 @@
+tool_id: simplemma
+display_name: simplemma (adbar)
+category: document-ingest
+status: experimental
+type: library
+
+source:
+  github: https://github.com/adbar/simplemma
+  docs: https://adbar.github.io/simplemma/
+  docker: null
+  pypi: https://pypi.org/project/simplemma/
+
+relevance_to_personalai:
+  use_case: "Polish form -> lemma lookup for the ai-tutor lesson-header grounding check (a header may use any inflection of the fragment's own words); low_memory=True stream backend, 68 MB peak, 0 runtime dependencies"
+  phase: 1
+  replaces_what: "interim symmetric common-prefix matcher (356 of 4037 genuine forms refused, 27 of 4032 wrong accepts)"
+  alternatives: ["Morfeusz2 (SGJP, all lemmas per form; absent here, compiled)", "vendored form table of the course lemmas (45343 forms, 1.17 MB; data licence provenance unclear)"]
+
+highlights:
+  - "DEPEND pinned ==2.0.0, wheel sha256 db33b15f5aed6485a748ce34d1f510ca760af2633289ab9a8493e2afa785c352"
+  - "low_memory=True: 68 MB / 1.27 s vs default 420 MB / 2.44 s, identical lemmas on 3924 course tokens"
+  - "Zero runtime dependencies, no network or exec in the wheel (read 2026-12-09)"
+
+install:
+  hint: "pip install --user 'simplemma==2.0.0'; call simplemma.lemmatize(w, lang='pl', low_memory=True)"
+  docs_url: https://adbar.github.io/simplemma/
+  arm64_support: yes
+
+maintained_by: individual
+upstream_fork: null
+upstream_head: 8cec1c330262af77c8289655bc7479ed922a2b85
+upstream_head_date: 2026-12-09
+last_verified: 2026-12-09
+harvested_elements:
+  elements:
+    - id: E1
+      name: "lemmatize() with the stream dictionary backend"
+      disposition: DEPEND
+      closes: [N41]
+added_by: manual
+added_reason: "FamilyPAI intake T01-simplemma (thread 20261209-094216): PILOT, E1 DEPEND, closes N41; trial = ai-tutor B32g-b2 swap, flips to active with runs_on when it passes"
