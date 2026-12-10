@@ -1,7 +1,10 @@
 tool_id: seizurecheck
 display_name: seizurecheck (martinfrancois)
 category: video
-status: experimental
+status: active
+runs_on:
+  - at: "LXC122: static musl binary under docker --network none, 0.1.0"
+    probe: {kind: path, host: lxc122, name: /opt/pai/vendor/seizurecheck-0.1.0/seizurecheck-0.1.0-x86_64-unknown-linux-musl}
 type: cli
 
 source:
