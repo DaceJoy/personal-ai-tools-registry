@@ -1,0 +1,32 @@
+tool_id: pse-test-media
+display_name: pse-test-media (TRACE Center)
+category: video
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/traceRERC/pse-test-media
+  docs: null
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "External known-answer videos for PSE checkers: 52 WCAG-applicable definitions with expected results per standard (author of the 2024 guideline gap analysis)"
+  phase: 1
+  replaces_what: "nothing -- acceptance data for the ai-tutor photosensitivity gate (N43)"
+  alternatives: []
+
+maintained_by: user
+upstream_fork: null
+upstream_head: 5ab24fec9de3c320b19d46b82bebf8731f92bd2f
+upstream_head_date: 2026-12-10
+last_verified: 2026-12-10
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea/targets/T03-pse-test-media.md"
+  elements:
+    - id: E1
+      name: "WCAG known-answer set + frame generator (BSD-3, notice kept)"
+      disposition: HARVEST
+      closes: [N43]
+added_by: manual
+added_reason: "FamilyPAI intake T03-pse-test-media.md (thread 20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea): HARVEST as acceptance data for ai-tutor B23a"

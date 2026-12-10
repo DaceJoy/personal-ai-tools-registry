@@ -138,6 +138,9 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [NiazMorshed2007/reanimate](tools/reanimate/meta.yaml) | 2026-11-30 | `3f7a55a2986a` | 3 | 👀 watch |
 | [google-labs-code/design.md](tools/design-md/meta.yaml) | 2026-11-30 | `db977b3c1d1f` | 3 | 👀 watch |
 | [google-labs-code/stitch-skills](tools/stitch-skills/meta.yaml) | 2026-11-30 | `39e9ba2941c6` | 3 | 👀 watch |
+| [seizurecheck](tools/seizurecheck/meta.yaml) | 2026-12-10 | `efe0c32bf891` | 1 | 🧪 experimental |
+| [pse-test-media (TRACE)](tools/pse-test-media/meta.yaml) | 2026-12-10 | `5ab24fec9de3` | 1 | 👀 watch |
+| [pse-reference-media](tools/pse-reference-media/meta.yaml) | 2026-12-10 | `8f5c995de318` | 1 | 👀 watch |
 | [GoogleChrome/modern-web-guidance](tools/modern-web-guidance/meta.yaml) | 2026-11-30 | `2b4aa13a72dd` | 3 | 👀 watch |
 | [GSAP core + Flip](tools/gsap/meta.yaml) | 2026-11-16 | `5e6c35ff8eed` | 3 | 🧪 experimental |
 | [React Bits](tools/react-bits/meta.yaml) | 2026-11-16 | `cf2801031f07` | 3 | 👀 watch |

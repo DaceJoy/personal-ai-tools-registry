@@ -1,0 +1,46 @@
+tool_id: seizurecheck
+display_name: seizurecheck (martinfrancois)
+category: video
+status: experimental
+type: cli
+
+source:
+  github: https://github.com/martinfrancois/seizurecheck
+  docs: https://github.com/martinfrancois/seizurecheck/blob/main/docs/reading-the-output.md
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Photosensitivity (PSE) verdict per lesson film under WCAG 2.3.1 / EN 301 549 9.2.3.1 for the ai-tutor frame gate, screen and viewing distance as inputs (phone and laptop profiles)"
+  phase: 1
+  replaces_what: "nothing -- the gate had no photosensitivity check (frame_gate.py B18 finds one-frame render pops only)"
+  alternatives: ["EA IRIS (REJECT: broadcast area by frame mean, issue 15)", "iris-pse-detection (REJECT: port of the same rule)", "own WCAG counter in frame_gate.py (fallback if the trial fails)"]
+
+highlights:
+  - "Published agreement on TRACE known-answer videos: WCAG 48/52, Trace 2024 166/176, ITU-R/Ofcom/ISO 131/138 each (docs/reference-set/trace-disagreements.md)"
+  - "No network crate in source or Cargo.lock (read 2026-12-10); static musl binary with LGPL FFmpeg inside"
+  - "Risks: repo 3 days old at intake, single maintainer, agent-written, breaking changes until 1.0.0"
+
+install:
+  hint: "v0.1.0 x86_64-unknown-linux-musl asset, sha256 from checksums.txt + provenance.sigstore.json verified; run under docker --network none --read-only on LXC122"
+  docs_url: https://github.com/martinfrancois/seizurecheck#get-started
+  arm64_support: yes
+
+maintained_by: individual
+upstream_fork: null
+upstream_head: efe0c32bf891aba308bdd3bf479fd7d0a0383d6c
+upstream_head_date: 2026-12-10
+last_verified: 2026-12-10
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea/targets/T04-seizurecheck.md"
+  elements:
+    - id: E1
+      name: "CLI verdict per rule set (WCAG 2.3.1 used)"
+      disposition: DEPEND
+      closes: [N43]
+    - id: E2
+      name: "screen/distance-aware area limit"
+      disposition: DEPEND
+      closes: [N43]
+added_by: manual
+added_reason: "FamilyPAI intake T04-seizurecheck (thread 20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea): PILOT; trial = ai-tutor B23a acceptance (TRACE WCAG 52 + pse-reference-media + own renders); flips to active with runs_on LXC122 when it passes"

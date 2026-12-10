@@ -1,0 +1,15 @@
+tool_id: seizurecheck
+detected_by: manual
+detected_date: 2026-12-10
+
+primary_category: video
+additional_categories: [accessibility]
+
+use_cases:
+  - "WCAG 2.3.1 photosensitivity gate for rendered lesson films"
+
+tags:
+  phase: [1]
+  type: [cli]
+  maintained_by: individual
+  grill_program: "20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea"

@@ -1,0 +1,15 @@
+tool_id: pse-test-media
+detected_by: manual
+detected_date: 2026-12-10
+
+primary_category: video
+additional_categories: [accessibility]
+
+use_cases:
+  - "known-answer data for a WCAG 2.3.1 photosensitivity gate"
+
+tags:
+  phase: [1]
+  type: [harvest-source]
+  maintained_by: user
+  grill_program: "20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea"

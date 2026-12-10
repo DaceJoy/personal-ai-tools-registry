@@ -1,0 +1,32 @@
+tool_id: pse-reference-media
+display_name: pse-reference-media (martinfrancois)
+category: video
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/martinfrancois/pse-reference-media
+  docs: null
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Realistic negatives for PSE checkers: openly licensed footage (cuts, pans, grain, fades, 10-60 fps, 4K) that must pass"
+  phase: 1
+  replaces_what: "nothing -- acceptance data for the ai-tutor photosensitivity gate (N43)"
+  alternatives: []
+
+maintained_by: individual
+upstream_fork: null
+upstream_head: 8f5c995de318c056ac6cce935b03034dd3fdb193
+upstream_head_date: 2026-12-10
+last_verified: 2026-12-10
+harvested_elements:
+  verdict_file: "familypai:MEMORY/WORK/20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea/targets/T05-pse-reference-media.md"
+  elements:
+    - id: E1
+      name: "clips + manifest as realistic negatives (per-clip licence kept)"
+      disposition: HARVEST
+      closes: [N43]
+added_by: manual
+added_reason: "FamilyPAI intake T05-pse-reference-media.md (thread 20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea): HARVEST as acceptance data for ai-tutor B23a"
