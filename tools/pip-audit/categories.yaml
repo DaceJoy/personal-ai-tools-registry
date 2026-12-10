@@ -1,0 +1,16 @@
+tool_id: pip-audit
+detected_by: manual
+detected_date: 2026-12-10
+
+primary_category: security-scanning
+additional_categories: []
+
+use_cases:
+  - "Pre-push gate on requirement files: block known vulnerabilities a push introduces"
+  - "Weekly sweep of hash-pinned *.lock files Dependabot cannot read"
+
+tags:
+  phase: [1]
+  type: [cli]
+  maintained_by: organization
+  grill_program: "20261112-2240_maintenance-weekend-updates-and-security-tests"

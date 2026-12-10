@@ -1,0 +1,49 @@
+tool_id: pip-audit
+display_name: pip-audit (PyPA)
+category: security-scanning
+status: active
+type: cli
+
+source:
+  github: https://github.com/pypa/pip-audit
+  docs: https://github.com/pypa/pip-audit#readme
+  docker: null
+  pypi: https://pypi.org/project/pip-audit/
+
+relevance_to_personalai:
+  use_case: "Known-vulnerability audit of the household's pinned Python requirement files: pre-push gate (block findings a push introduces) and a weekly sweep of every tracked requirements*.txt|.lock"
+  phase: 1
+  replaces_what: "a pre-push CVE gate and scripts/audit-deps.sh that called a pip-audit never installed on the CC host (skipped on every push)"
+  alternatives: ["Dependabot (blind to *.lock names: 0 alerts on proxy/requirements.lock with idna 3.13 open, measured 2026-12-10)", "grype via the E17 image scan (installed packages in images, severe + MEDIUM_WATCH only)"]
+
+highlights:
+  - "DEPEND pinned ==2.10.1 (2026-06-10) in a hash-pinned tool venv, 29 dists, age cut --exclude-newer 2026-11-26 (FamilyPAI infra/tool-venvs/pip-audit)"
+  - "--disable-pip --no-deps audits a hashed cp312 lock from python 3.11 in 0.3-0.4 s; default mode failed 2 of 11 locks on a hash mismatch (no CVE)"
+  - "Recall 74/74 of Dependabot's open GHSA on core/ingestion/requirements.txt (2026-12-10)"
+  - "Exits 0 on a package it could not look up (skip_reason): the household gate reads that as BLIND"
+
+install:
+  hint: "FamilyPAI infra/tool-venvs/pip-audit/install.sh (venv ~/.local/share/pip-audit-venv, pip --no-deps --require-hashes); call through scripts/pip-audit-gate.py"
+  docs_url: https://github.com/pypa/pip-audit#readme
+  arm64_support: yes
+
+maintained_by: organization
+upstream_fork: null
+upstream_head: 864264baeb9a9e30115a0f2838fe4769cf5a0840
+upstream_head_date: 2026-12-01
+last_verified: 2026-12-10
+harvested_elements:
+  elements:
+    - id: E1
+      name: "requirement-file audit with --disable-pip --no-deps"
+      disposition: DEPEND
+      closes: [N42]
+    - id: E2
+      name: "JSON report (id, aliases, fix_versions, skip_reason)"
+      disposition: DEPEND
+      closes: [N42]
+added_by: manual
+added_reason: "FamilyPAI intake T01-pip-audit (thread 20261112-2240, item ISC-PIPAUDIT, GRILL-PIPAUDIT.md): DEPEND E1+E2, closes N42"
+runs_on:
+  - at: "cc-host: ~/.local/share/pip-audit-venv (pre-push CVE-GATE + weekly cron scripts/pip-audit-sweep.sh)"
+    probe: {kind: path, host: cc-host, name: ~/.local/share/pip-audit-venv/bin/python}
