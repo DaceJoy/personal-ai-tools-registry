@@ -28,13 +28,14 @@ install:
 
 maintained_by: community-individual
 upstream_fork: https://github.com/DaceJoy/upstream-pai
-upstream_head: f6ab5e0228bfb356c82edbf52b69344dbd585486            # danielmiessler/LifeOS@main
-upstream_head_date: 2026-11-05
-last_verified: 2026-11-13
+upstream_head: b0f3e2457e94c15e747c1f5bc0167ee46e916c66            # danielmiessler/LifeOS@main
+upstream_head_date: 2026-12-13
+last_verified: 2026-12-15
 
 harvested_elements:
-  # Second adoption review (releases 7.28.3, 7.40.4, 8.761.0), 2026-11-13. Concepts only, in our own
-  # words; nothing vendored. NEEDS ids refer to our private needs register.
+  # Second adoption review (releases 7.28.3, 7.40.4, 8.761.0), 2026-11-13. Third review (10.0.215.1,
+  # 10.0.311.1; published as releases without git tags), 2026-12-15. Concepts only, in our own words;
+  # nothing vendored. NEEDS ids refer to our private needs register.
   adopt_concept:
     - "A reviewer never resolves a conflict it cannot source (N19)"
     - "An evaluation that did not run reports UNMEASURED, never pass"
@@ -43,6 +44,7 @@ harvested_elements:
     - "A kept change's cheap evaluation becomes a recurring standing check (N11)"
     - "An unanswered default is recorded as unratified, never as agreement (N19, N22)"
     - "Alerts routed by severity under a daily interruption budget; a silent monitor counts as a missing heartbeat (N03, N19, N24)"
+    - "Untrusted prompt text is screened for file mentions before a print-mode session; permission rules and tool hooks do not cover that channel (verified on our host, N10)"
   built:
     - "Pre-push gate asks the host whether the remote is private and refuses what it cannot confirm (N33)"
   deferred:
@@ -51,13 +53,20 @@ harvested_elements:
     - "Re-checking the exact outgoing bytes at every send -- partial today, full gate not yet planned"
     - "Conversation trust taken from its least-trusted member, failing closed"
     - "Replacing per-call guard hooks with permission rules -- waits on our own hook fire/catch counts"
-    - "Smaller always-on doctrine core -- waits on an outcome measure"
-  have_already: ["fresh diagnosis after repeated failed fixes", "work-location inventory", "script-only heartbeats", "model registry with pool-aware fallback"]
+    - "Smaller always-on doctrine core -- waits on an outcome measure (third review: still no outcome measure)"
+    - "A fix reads verified only when its test fails on the pre-fix commit -- partly held, replay not mechanized"
+    - "A format check that flags a first line its body contradicts -- measure incidence first"
+    - "Per-door canary secret checked for egress -- no stated need yet"
+  have_already: ["fresh diagnosis after repeated failed fixes", "work-location inventory", "script-only heartbeats", "model registry with pool-aware fallback",
+                 "checks proven on a known-bad and a known-good specimen", "scrutiny scaled by reversibility", "health checks that probe the served artifact",
+                 "classic GitHub token shape in the secret filter", "throwaway-VM and native CLI sandbox already options in our isolation pick"]
   rejected:
     - "Typed archive as a loading axis -- measured worse recall on our pool"
     - "Criteria forced to move with code every turn; per-edit complexity meter; vulnerability-feed cross-reference (no felt need)"
     - "Append-only event store with derived state files (an existing decision log covers the use)"
     - "Dashboard and installer re-proposals -- earlier rejections stand, premise unchanged"
+    - "Multi-lab council for second opinions -- no stated need; returns only with one"
+    - "Outcome-rewritten agent files -- we do not run agent fan-out"
   skipped: "single-user desktop and messaging surfaces, voice, statusline, bundled skills"
 added_by: initial-setup
 added_reason: "Foundation of this project"
