@@ -14,10 +14,11 @@ relevance_to_personalai:
   use_case: "Reduces token usage ~49x on coding tasks via Tree-sitter AST knowledge graph"
   phase: 1
   replaces_what: null
-  alternatives: []
+  alternatives: [codanna (PARK), claude-context (PARK), serena (REJECT now), code-graph-mcp (REJECT)]   # R32 2026-12-16
 
 highlights:
   - "49x token reduction on daily tasks, 6.8x on code review"
+  - "HOUSEHOLD MEASURED 2026-12-16 (R32): raw query JSON was 4x the bytes of rg on callers_of canonical_type (8658 vs 2055 B) but exact (9 true sites vs 9 of 21 rg lines); scripts/crg-brief.py cuts it to 643 B. The vendor 49x is unverified here"
   - "Tree-sitter AST → local knowledge graph → MCP server"
   - "Graph-based context instead of file dumps"
   - "Default ON — easy to disable per device"
@@ -32,6 +33,7 @@ upstream_fork: https://github.com/DaceJoy/upstream-code-review-graph
 upstream_head: d72e8fbf7ef571b668c26a4222a284bf7792e7a1            # tirth8205/code-review-graph@staging
 upstream_head_date: 2026-10-15
 last_verified: 2026-12-16   # re-read v2.4.0.1: no security item; build/update parse in chunks (memory no longer grows with repo size), YAML scan capped at 64 KiB (stall fix), new doctor command, schema stays 15; upgraded on cc-host, known answer 9 kept
+verdict_source: familypai:MEMORY/WORK/20261115-221832_familypai-program-register/GRILL-R32.md (2026-12-16, KEEP + crg-brief; alternatives ranked)
 added_by: initial-setup
 added_reason: "Solves context window pressure without truncating — structural solution"
 # runs_on: where the household RUNS this tool, measured (host: how, version). Non-empty = a release
