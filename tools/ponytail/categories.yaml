@@ -1,0 +1,15 @@
+tool_id: ponytail
+detected_by: manual
+detected_date: 2026-12-16
+
+primary_category: coding-agent-prompt
+additional_categories: []
+
+use_cases:
+  - "N44: smallest complete change per coding task; piloted as household text in a randomized live A/B (FamilyPAI row 3.5 CS)"
+
+tags:
+  phase: [1]
+  type: [skill-pack]
+  maintained_by: community-individual
+  grill_program: "20261111-203104_atom-registry-and-loading-eval"

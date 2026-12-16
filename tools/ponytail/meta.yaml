@@ -1,0 +1,34 @@
+tool_id: ponytail
+display_name: Ponytail
+category: coding-agent-prompt
+status: watch
+type: skill-pack
+
+source:
+  github: https://github.com/DietrichGebert/ponytail
+  docs: https://github.com/DietrichGebert/ponytail#readme
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "N44: sessions write more code than a task needs; a write-less-code instruction is piloted as household text (not the vendor plugin) in a randomized live A/B from 2026-12-30"
+  phase: 1
+  replaces_what: null
+  alternatives: []
+
+highlights:
+  - "Vendor benchmark 2026-10-07 (39 tasks x 5, Opus 5.5): about half the code, a quarter lower cost; self-reported"
+  - "Independent tests on their own tasks saw about 14-15% less code with no measured quality loss"
+  - "The Claude Code plugin runs node hooks (ledger, optional webhook); the household pilot does not install it"
+
+install:
+  hint: "NOT installed. Household pilot = our own SessionStart hook with adapted text (FamilyPAI row 3.5 CS)"
+  docs_url: https://github.com/DietrichGebert/ponytail#readme
+  arm64_support: unknown
+
+maintained_by: community-individual
+upstream_head: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+upstream_head_date: 2026-12-14
+last_verified: 2026-12-16
+added_by: manual
+added_reason: "Re-grade of batch 44 REPO-26 REJECT IGNORE[dup] (its premise: /simplify covers it; /simplify ran in 0 of 2505 sessions). FamilyPAI GRILL-3.5-CS.md Iter 125: WATCH, core idea piloted as household text T2; plugin code rejected (third-party node on a host with no isolation layer)"
