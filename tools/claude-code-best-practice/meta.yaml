@@ -1,0 +1,35 @@
+tool_id: claude-code-best-practice
+display_name: Claude Code Best Practice (shanraisshan)
+category: coding-agent-prompt
+status: watch
+type: skill-pack
+
+source:
+  github: https://github.com/shanraisshan/claude-code-best-practice
+  docs: https://github.com/shanraisshan/claude-code-best-practice#readme
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Curated index of Claude Code docs, tips and skill repositories; a reading list, not a tool"
+  phase: 1
+  replaces_what: null
+  alternatives: []
+
+highlights:
+  - "MIT, 75k stars, pushed daily"
+  - "Tips cite Claude Code team posts; sections on sessions, skills, hooks, limits"
+
+install:
+  hint: "NOT installed"
+  docs_url: https://github.com/shanraisshan/claude-code-best-practice#readme
+  arm64_support: unknown
+
+maintained_by: community-individual
+upstream_fork: null
+upstream_head: dbe0183e0a6aedd34db44ec1bcd9a458644e6b62
+upstream_head_date: 2026-12-23
+last_verified: 2026-12-23
+verdict_source: "familypai:MEMORY/WORK/20261111-090654_yodo-two-day-session-audit/w703/VERDICTS.md"
+added_by: manual
+added_reason: "Link sent by mic on WhatsApp 2026-12-21 (#qe3). WATCH: README and the usage-limits report read, nothing to install"

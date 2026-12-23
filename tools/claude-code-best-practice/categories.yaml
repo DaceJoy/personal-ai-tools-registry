@@ -1,0 +1,14 @@
+tool_id: claude-code-best-practice
+detected_by: manual
+detected_date: 2026-12-23
+
+primary_category: coding-agent-prompt
+additional_categories: []
+
+use_cases:
+  - "Curated index of Claude Code docs, tips and skill repositories; a reading list, not a tool"
+
+tags:
+  phase: [1]
+  type: [skill-pack]
+  maintained_by: community-individual

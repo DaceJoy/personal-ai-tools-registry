@@ -99,6 +99,8 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [AstraQuant (patterns only, OWNED-ELSEWHERE)](tools/astra-quant-agent/meta.yaml) | 2026-11-01 | `e0b29fef1818` | 1 | 👀 watch |
 | [Awesome Free LLM APIs](tools/awesome-free-llm-apis/meta.yaml) | 2026-11-01 | `2527fd445fb9` | 1 | 👀 watch |
 | [Caveman](tools/caveman/meta.yaml) | 2026-11-01 | `9b68f7ed12b0` | 1 | 👀 watch |
+| [browser-use](tools/browser-use/meta.yaml) | 2026-12-23 | `68dd14f0b520` | 3 | 👀 watch |
+| [Claude Code Best Practice (shanraisshan)](tools/claude-code-best-practice/meta.yaml) | 2026-12-23 | `dbe0183e0a6a` | 1 | 👀 watch |
 | [Ponytail](tools/ponytail/meta.yaml) | 2026-12-16 | `c01848810e99` | 1 | 👀 watch |
 | [ChatGPT YouTube Agent Skill](tools/chatgpt-youtube-agent-skill/meta.yaml) | 2026-11-01 | `6314d3c17dfa` | 2 | 👀 watch |
 | [Chrome DevTools MCP](tools/chrome-devtools-mcp/meta.yaml) | 2026-11-01 | `8d009e854f8a` | 2 | 👀 watch |

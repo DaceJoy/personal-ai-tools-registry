@@ -1,0 +1,14 @@
+tool_id: browser-use
+detected_by: manual
+detected_date: 2026-12-23
+
+primary_category: browser-automation
+additional_categories: []
+
+use_cases:
+  - "Browser agent: the model writes Python that drives Chrome over CDP. No open need row names it; page fetch is served by familypai-crawl4ai and neko"
+
+tags:
+  phase: [3]
+  type: [agent-framework]
+  maintained_by: company
