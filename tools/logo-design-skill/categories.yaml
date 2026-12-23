@@ -6,7 +6,7 @@ primary_category: skill-packs
 additional_categories: []
 
 use_cases:
-  - "Well-built but no fit: CreatePAIPackIcon already covers our one branding touchpoint at good-enough quality; its 1,432-file reference SVG library is third-party trademarked material, flagged IGNORE for vendoring"
+  - "Course logo and other household marks (first use: CAIO course films, 2026-12-23); its 1,432-file reference SVG library is third-party trademarked material, flagged IGNORE for vendoring"
 
 tags:
   phase: [3]

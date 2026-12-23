@@ -1,7 +1,7 @@
 tool_id: logo-design-skill
 display_name: Logo Design Skill
 category: skill-packs
-status: watch
+status: active
 type: skill-pack
 
 source:
@@ -11,7 +11,7 @@ source:
   pypi: null
 
 relevance_to_personalai:
-  use_case: "Well-built but no fit: CreatePAIPackIcon already covers our one branding touchpoint at good-enough quality; its 1,432-file reference SVG library is third-party trademarked material, flagged IGNORE for vendoring"
+  use_case: "Course logo and other household marks (first use: CAIO course films, 2026-12-23); its 1,432-file reference SVG library is third-party trademarked material, flagged IGNORE for vendoring"
   phase: 3
   replaces_what: null
   alternatives: []
@@ -27,8 +27,11 @@ install:
 
 maintained_by: community-individual
 upstream_fork: null
-upstream_head: 734090317a2155c5bf1ae8bd4cc85c6848a0128f
-upstream_head_date: 2026-10-20
-last_verified: 2026-11-01
+upstream_head: 9e92d677c1c4b971c13f492d62d81a3de7d27442
+upstream_head_date: 2026-12-07
+last_verified: 2026-12-23
 added_by: manual
-added_reason: "T21 grill (S3b): WATCH, no NEEDS.md row; TRADEMARKS.md flags its reference library as not vendorable regardless of future fit"
+added_reason: "2026-12-23 HARVEST into ~/.claude/skills/logo-design without the trademark library (mic asked for a logo skill); earlier T21 grill (S3b): WATCH, no NEEDS.md row; TRADEMARKS.md flags its reference library as not vendorable regardless of future fit"
+runs_on:
+  - at: "cc-host: ~/.claude/skills/logo-design @9e92d677 (text + scripts, no logo library)"
+    probe: {kind: skill, host: cc-host, name: logo-design}
