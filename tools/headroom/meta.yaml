@@ -1,0 +1,44 @@
+tool_id: headroom
+display_name: Headroom (context compression layer)
+category: token-optimization
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/headroomlabs-ai/headroom
+  docs: https://github.com/headroomlabs-ai/headroom#readme
+  docker: null
+  pypi: null
+
+relevance_to_personalai:
+  use_case: "Compresses tool output, RAG chunks and history before the model sees them. Graded 2026-06-26: not suitable as a proxy or architecture (5 of 6 compressors lose content; its retrieve tool appears only on compressed turns, which breaks the prompt-cache prefix; no tenant boundary). The idea of keeping the original and retrieving it on demand was rebuilt in our daemon under the tenant boundary."
+  phase: 1
+  replaces_what: null
+  alternatives: [rtk, caveman]
+
+licence:
+  spdx: Apache-2.0
+  read: "license.spdx_id via gh api repos/headroomlabs-ai/headroom (2026-12-24)"
+  notes: "idea only, no code copied"
+
+harvested_elements:
+  elements:
+    - id: E1
+      what: "defer bulk content to a reference and retrieve the original on demand (its CCR)"
+      disposition: "REIMPLEMENT -- FamilyPAI containers/daemon POST /context/retrieve and context defer in memory_relevant.py"
+      closes: []
+  verdict_file: "familypai:MEMORY/WORK/20260626_headroom-eval-context-mgmt/GRILL.md"
+  falsifier: "POST /context/retrieve does not return the deferred original for a reference of the same tenant, or returns it to another tenant"
+
+install:
+  hint: "nothing installed"
+  docs_url: https://github.com/headroomlabs-ai/headroom#readme
+  arm64_support: unknown
+
+maintained_by: company
+upstream_fork: null
+upstream_head: 95b2333ee5a3f1cbe512ca04a6563c3572835758
+upstream_head_date: 2026-06-22
+last_verified: 2026-06-26
+added_by: manual
+added_reason: "Verdict of 2026-06-26 (v0.27.0), older than the intake canon, so it never had an entry; back-filled 2026-12-24 (FamilyPAI W432). Upstream is at v0.46.0: a new grill must say what changed since."

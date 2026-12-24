@@ -134,6 +134,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [GoogleChrome/modern-web-guidance (current web-platform guides for coding agents)](tools/modern-web-guidance/meta.yaml) | 2026-11-30 | `2b4aa13a72dd` | 3 | 👀 watch |
 | [GSAP (GreenSock, Webflow) -- core + Flip](tools/gsap/meta.yaml) | 2026-11-16 | `5e6c35ff8eed` | 3 | 🧪 experimental |
 | [gstack](tools/gstack/meta.yaml) | 2026-11-01 | `f739756389d1` | 1 | 👀 watch |
+| [Headroom (context compression layer)](tools/headroom/meta.yaml) | 2026-06-26 | `95b2333ee5a3` | 1 | 👀 watch |
 | [House Planner](tools/house-planner/meta.yaml) | 2026-11-01 | `5c91280da6c5` | 3 | 👀 watch |
 | [Humanizer (blader)](tools/humanizer/meta.yaml) | 2026-11-03 | `0ef9fe5bc357` | 2 | 👀 watch |
 | [HyperFrames (HTML to video, HeyGen)](tools/hyperframes/meta.yaml) | 2026-11-10 | `845bd638a778` | 3 | 👀 watch |

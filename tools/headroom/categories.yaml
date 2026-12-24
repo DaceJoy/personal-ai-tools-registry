@@ -1,0 +1,19 @@
+tool_id: headroom
+detected_by: w432-precanon-backfill
+detected_date: 2026-12-24
+
+primary_category: token-optimization
+additional_categories: []
+
+keywords:
+  - context compression
+  - reversible retrieve
+  - prompt cache
+  - tool output
+
+use_cases:
+  - "Idea source for deferring bulk context to a tenant-bound reference (built in FamilyPAI)"
+
+tags:
+  phase: [1]
+  type: [harvest-source]
