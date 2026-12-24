@@ -59,14 +59,14 @@ upstream_fork: <url | household-mirror:<owner>__<repo>.bundle | null>   # deleti
                                # weekly, kept when upstream is gone); a GitHub fork dies with a DMCA on the fork network
 upstream_head: <sha or null>   # the commit this entry was last verified AGAINST (the PIN)
 upstream_head_date: <date>     # that commit's date -- drift is measured from these two
-last_verified: <date>
+last_verified: <date>          # after any entry change: python3 scripts/readme-table.py, commit README.md with it
 runs_on:                       # where the household RUNS it; omit if installed nowhere. A new
   - at: "<host>: <how>, <version>" # upstream release raises an alarm only for entries carrying this
     probe: {kind: <pip|docker-container|docker-image|unit|path|skill>, host: <cc-host|lxc122|lxc130|lxc131>,
             name: <pkg|container|image|unit|path|skill>, version: "<x.y.z>"}  # version optional;
                                # pip also takes python: <abs path> / container: <name>. TYPED DATA, never a
                                # command: FamilyPAI registry-fact-probe.py runs it daily (06:08) and flags
-                               # NOT_INSTALLED / VERSION_DRIFT; a plain-string item reads UNPROBED (actionable).
+                               # NOT_INSTALLED / VERSION_DRIFT; pre-commit refuses an item without a valid probe.
                                # (status: active is not that proxy -- 6 of 9 ran nowhere, 2026-11-23)
                                # REQUIRED when status: active (active = a service we run, rubric ADOPT);
                                # pre-commit scripts/check-status.py refuses an active entry without it

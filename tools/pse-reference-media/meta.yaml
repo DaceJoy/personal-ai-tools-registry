@@ -5,7 +5,7 @@ status: watch
 type: harvest-source
 
 source:
-  github: https://github.com/martinfrancois/pse-reference-media
+  github: https://github.com/martinfrancois/seizurecheck-reference-media   # renamed upstream, was pse-reference-media
   docs: null
   docker: null
   pypi: null

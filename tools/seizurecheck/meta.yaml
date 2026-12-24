@@ -33,7 +33,7 @@ maintained_by: individual
 upstream_fork: null
 upstream_head: efe0c32bf891aba308bdd3bf479fd7d0a0383d6c
 upstream_head_date: 2026-12-10
-last_verified: 2026-12-15   # re-read v0.1.0..v0.2.1: perf (32-bit flash-area counts, fewer threads, buffer reuse) + install scripts/Windows ZIP, no rule or verdict fix; stays at 0.1.0 -- the analyzer arithmetic changed, so a swap re-runs the ai-tutor B23b acceptance first; no latency need today
+last_verified: 2026-12-24   # read v0.1.0..v0.4.0: perf up to v0.2.1; v0.3.0 and v0.4.0 change verdicts (area window counted in whole pixels, pixel shape and rotation applied, report schema 2.0); stays at 0.1.0 until the ai-tutor acceptance is re-run on 0.4.0
 harvested_elements:
   verdict_file: "familypai:MEMORY/WORK/20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea/targets/T04-seizurecheck.md"
   elements:
