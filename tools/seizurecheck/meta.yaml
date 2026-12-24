@@ -3,8 +3,8 @@ display_name: seizurecheck (martinfrancois)
 category: video
 status: active
 runs_on:
-  - at: "LXC122: static musl binary under docker --network none, 0.4.0"
-    probe: {kind: path, host: lxc122, name: /opt/pai/vendor/seizurecheck-0.4.0/seizurecheck-0.4.0-x86_64-unknown-linux-musl}
+  - at: "LXC122: static musl binary under docker --network none, 0.5.0"
+    probe: {kind: path, host: lxc122, name: /opt/pai/vendor/seizurecheck-0.5.0/seizurecheck-0.5.0-x86_64-unknown-linux-musl}
 type: cli
 
 source:
@@ -25,7 +25,7 @@ highlights:
   - "Risks: repo 3 days old at intake, single maintainer, agent-written, breaking changes until 1.0.0"
 
 install:
-  hint: "v0.4.0 x86_64-unknown-linux-musl asset, sha256 from checksums.txt + provenance.sigstore.json verified; run under docker --network none --read-only on LXC122"
+  hint: "v0.5.0 x86_64-unknown-linux-musl asset, sha256 from checksums.txt + provenance.sigstore.json verified; run under docker --network none --read-only on LXC122"
   docs_url: https://github.com/martinfrancois/seizurecheck#get-started
   arm64_support: yes
 
@@ -33,7 +33,7 @@ maintained_by: individual
 upstream_fork: null
 upstream_head: efe0c32bf891aba308bdd3bf479fd7d0a0383d6c
 upstream_head_date: 2026-12-10
-last_verified: 2026-12-24   # read v0.1.0..v0.4.0: perf up to v0.2.1; v0.3.0 and v0.4.0 change verdicts (area window counted in whole pixels, pixel shape and rotation applied, report schema 2.0); 0.4.0 in use since 2026-12-24: ai-tutor acceptance PASS (822 runs, b23/ACCEPTANCE-v0.4.0.md); a run peaks at 1.57 GB, so runs go one at a time; v0.5.0 (moving flashes, report schema 3.0) waits for its own acceptance, ai-tutor item K76
+last_verified: 2026-12-24   # read v0.1.0..v0.4.0: perf up to v0.2.1; v0.3.0 and v0.4.0 change verdicts (area window counted in whole pixels, pixel shape and rotation applied, report schema 2.0); 0.5.0 in use since 2026-12-24: refuses a flash that moves across the picture, report schema 3.0; ai-tutor acceptance PASS (848 runs, b23/ACCEPTANCE-v0.5.0.md), no exit code differs from 0.4.0 on the 822 shared runs; 0.4.0 peaked at 1.57 GB a run, so runs go one at a time under 2 GB
 harvested_elements:
   verdict_file: "familypai:MEMORY/WORK/20261210-094048_intake-pse-flash-detection-tools-for-the-tutor-video-gate-ea/targets/T04-seizurecheck.md"
   elements:
