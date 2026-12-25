@@ -24,8 +24,8 @@ harvested_elements:
   falsifier: "FamilyPAI docs/needs-probes/N09.sh counts skill dirs without a source: key: 31 before the provenance lines, 24 after; removing any one of the six source lines makes it 25"
 
 maintained_by: individual
-upstream_head: bbadaa631c37af594e5a05c9cefacd9956136b18
-upstream_head_date: 2026-11-27
-last_verified: 2026-11-28
+upstream_head: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
+upstream_head_date: 2026-12-23
+last_verified: 2026-12-25
 added_by: intake-link-batch-46-skills-video-local-llm
 added_reason: "mic 2026-11-28 ~01:30 handed the link (seam handle #m9v); we run six skills derived from it"

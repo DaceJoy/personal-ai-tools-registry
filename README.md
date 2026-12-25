@@ -122,16 +122,16 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [DiscordChatExporter](tools/discordchatexporter/meta.yaml) | 2026-11-01 | `14ee1f64906c` | 1 | ✅ active |
 | [Docling](tools/docling/meta.yaml) | 2026-11-01 | `26a5bcfd0812` | 2 | 👀 watch |
 | [editonny (local video editing skill)](tools/editonny/meta.yaml) | 2026-11-10 | `49714f2fba6e` | 3 | 👀 watch |
-| [emilkowalski/skills (UI design-engineering skills)](tools/emilkowalski-skills/meta.yaml) | 2026-11-04 | `c8a79627b59d` | 3 | 👀 watch |
+| [emilkowalski/skills (UI design-engineering skills)](tools/emilkowalski-skills/meta.yaml) | 2026-12-25 | `82d613b20ae1` | 3 | 👀 watch |
 | [Everything Claude Code](tools/everything-claude-code/meta.yaml) | 2026-11-01 | `b38be6a7f635` | 1 | 👀 watch |
 | [fframes (Rust programmatic video, one SVG tree per frame)](tools/fframes/meta.yaml) | 2026-12-05 | `f6cb16796968` | 3 | 👀 watch |
 | [FounderOS (one-person company command center)](tools/founderos/meta.yaml) | 2026-11-04 | `a0b5db7eb6dc` | 3 | 👀 watch |
 | [Fracdiff (fixed-width fractional differencing, AFML ch. 5)](tools/fracdiff/meta.yaml) | 2026-11-10 | `c20981759e76` | 3 | 👀 watch |
 | [goodnight000/api-anything (site read APIs learned from traffic)](tools/api-anything/meta.yaml) | 2026-11-30 | `57879477a2fb` | 3 | 👀 watch |
 | [google-labs-code/design.md (DESIGN.md format and lint CLI)](tools/design-md/meta.yaml) | 2026-11-30 | `db977b3c1d1f` | 3 | 👀 watch |
-| [google-labs-code/stitch-skills (Google Stitch agent skills)](tools/stitch-skills/meta.yaml) | 2026-11-30 | `39e9ba2941c6` | 3 | 👀 watch |
+| [google-labs-code/stitch-skills (Google Stitch agent skills)](tools/stitch-skills/meta.yaml) | 2026-12-25 | `5f0a59a4b58f` | 3 | 👀 watch |
 | [google/elephant-goldfish-model (cold-reader review agents)](tools/elephant-goldfish-model/meta.yaml) | 2026-12-02 | `d306fb1fe813` | 3 | 👀 watch |
-| [GoogleChrome/modern-web-guidance (current web-platform guides for coding agents)](tools/modern-web-guidance/meta.yaml) | 2026-11-30 | `2b4aa13a72dd` | 3 | 👀 watch |
+| [GoogleChrome/modern-web-guidance (current web-platform guides for coding agents)](tools/modern-web-guidance/meta.yaml) | 2026-12-25 | `f86bda736bdb` | 3 | 👀 watch |
 | [GSAP (GreenSock, Webflow) -- core + Flip](tools/gsap/meta.yaml) | 2026-11-16 | `5e6c35ff8eed` | 3 | 🧪 experimental |
 | [gstack](tools/gstack/meta.yaml) | 2026-11-01 | `f739756389d1` | 1 | 👀 watch |
 | [Headroom (context compression layer)](tools/headroom/meta.yaml) | 2026-06-26 | `95b2333ee5a3` | 1 | 👀 watch |
@@ -193,7 +193,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [shinyobjectz/raea (video engine with a Stop-hook done gate)](tools/raea/meta.yaml) | 2026-12-02 | `313ac8ab832e` | 3 | 👀 watch |
 | [simplemma (adbar)](tools/simplemma/meta.yaml) | 2026-12-09 | `8cec1c330262` | 1 | ✅ active |
 | [skills (Vercel Labs CLI)](tools/vercel-skills-cli/meta.yaml) | 2026-11-01 | `92a9a34ac3bf` | 1 | 👀 watch |
-| [Skills For Real Engineers (mattpocock/skills)](tools/mattpocock-skills/meta.yaml) | 2026-11-28 | `bbadaa631c37` | 2 | 👀 watch |
+| [Skills For Real Engineers (mattpocock/skills)](tools/mattpocock-skills/meta.yaml) | 2026-12-25 | `688f28b1fffc` | 2 | 👀 watch |
 | [SkillSpector (NVIDIA)](tools/skillspector/meta.yaml) | 2026-11-29 | `636e4293e81c` | 3 | 👀 watch |
 | [SPLADE (Sparse Learned Representations)](tools/splade/meta.yaml) | 2026-11-01 | `8dcd33a054d7` | 2 | 👀 watch |
 | [T3 Code](tools/t3code/meta.yaml) | 2026-11-21 | `194025ef1102` | 2 | 🧪 experimental |
