@@ -122,7 +122,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [DiscordChatExporter](tools/discordchatexporter/meta.yaml) | 2026-11-01 | `14ee1f64906c` | 1 | ✅ active |
 | [Docling](tools/docling/meta.yaml) | 2026-11-01 | `26a5bcfd0812` | 2 | 👀 watch |
 | [editonny (local video editing skill)](tools/editonny/meta.yaml) | 2026-11-10 | `49714f2fba6e` | 3 | 👀 watch |
-| [emilkowalski/skills (UI design-engineering skills)](tools/emilkowalski-skills/meta.yaml) | 2026-12-25 | `82d613b20ae1` | 3 | 👀 watch |
+| [emilkowalski/skills (UI design-engineering skills)](tools/emilkowalski-skills/meta.yaml) | 2026-12-27 | `3ee2f065beba` | 3 | 👀 watch |
 | [Everything Claude Code](tools/everything-claude-code/meta.yaml) | 2026-11-01 | `b38be6a7f635` | 1 | 👀 watch |
 | [fframes (Rust programmatic video, one SVG tree per frame)](tools/fframes/meta.yaml) | 2026-12-05 | `f6cb16796968` | 3 | 👀 watch |
 | [FounderOS (one-person company command center)](tools/founderos/meta.yaml) | 2026-11-04 | `a0b5db7eb6dc` | 3 | 👀 watch |

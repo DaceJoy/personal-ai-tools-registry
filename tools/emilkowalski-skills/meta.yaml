@@ -23,8 +23,8 @@ harvested_elements:
   landed_at: "~/.claude/skills/break-ui (SKILL.md adapted + CATALOG.md + HOUSEHOLD.md + LICENSE)"
 
 maintained_by: individual
-upstream_head: 82d613b20ae1ef6e8c1951232d8f8edabf784f95
-upstream_head_date: 2026-12-17
-last_verified: 2026-12-25
+upstream_head: 3ee2f065beba5b627beba0217d79d17b9c2a8423
+upstream_head_date: 2026-12-27
+last_verified: 2026-12-27
 added_by: intake-link-batch-1
 added_reason: "Graded in docs/THIRD-PARTY-INTAKE.md batch 1 S8a design (L24, seam #i5b)"
