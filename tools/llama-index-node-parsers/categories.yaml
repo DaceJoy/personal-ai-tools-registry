@@ -1,0 +1,18 @@
+tool_id: llama-index-node-parsers
+detected_by: d25av
+detected_date: 2026-12-30
+
+primary_category: document-ingest
+additional_categories: []
+
+keywords:
+  - markdown chunking
+  - node parser
+  - header path
+
+use_cases:
+  - "Text splitting for a retrieval index (measured and not taken)"
+
+tags:
+  phase: [3]
+  type: [harvest-source]

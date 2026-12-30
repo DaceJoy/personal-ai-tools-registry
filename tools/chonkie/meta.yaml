@@ -1,0 +1,40 @@
+tool_id: chonkie
+display_name: Chonkie (text chunking library)
+category: document-ingest
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/feyninc/chonkie
+  docs: https://github.com/feyninc/chonkie#readme
+  docker: null
+  pypi: chonkie
+
+relevance_to_personalai:
+  use_case: "Asked for its LateChunker. Dropped: 2.0.0 removed it (MIGRATION.md) after no gain in the makers' own benchmark, and our embedding servers return one CLS vector per text. Its other chunkers only move boundaries: an oracle cut around the known answer gained -0.2 points at 16 [-3.7, 3.5] over 539 questions of our library. Look again when the embedding model changes to one that averages token vectors, or when a measured recall defect names a passage boundary."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  elements: []
+  verdict_file: "familypai:MEMORY/WORK/20261019-1700_library-unified-retrieval/d25/av/GRILL-AV.md"
+  licence_spdx: "MIT"
+
+licence:
+  spdx: MIT
+  read: "license.spdx_id via gh api repos/feyninc/chonkie (2026-12-30)"
+  notes: "nothing copied"
+
+install:
+  hint: "nothing installed"
+  docs_url: https://github.com/feyninc/chonkie#readme
+  arm64_support: unknown
+
+maintained_by: company
+upstream_fork: null
+upstream_head: 238ce69d870c21e61dd5372b3c2d0fe3b3c1dcf4
+upstream_head_date: 2026-12-30
+last_verified: 2026-12-30
+added_by: d25av
+added_reason: "Library thread row D25av: could another way of cutting lift what a library search returns? Measured, no for boundaries and headers."

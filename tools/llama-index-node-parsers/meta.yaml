@@ -1,0 +1,40 @@
+tool_id: llama-index-node-parsers
+display_name: LlamaIndex MarkdownNodeParser
+category: document-ingest
+status: watch
+type: harvest-source
+
+source:
+  github: https://github.com/run-llama/llama_index
+  docs: https://github.com/run-llama/llama_index#readme
+  docker: null
+  pypi: llama-index-core
+
+relevance_to_personalai:
+  use_case: "Dropped: it cuts at Markdown headings only, with no size limit, and Markdown is about 5 percent of our passages. Better boundaries gained nothing (oracle cut -0.2 points at 16) and the book's name in front of a passage, a stand-in for its header path, cost 5.9 points [-8.7, -3.3]. Package releases are already cut per chapter by our own code. Look again when the embedding model changes to one that averages token vectors, or when a measured recall defect names a passage boundary."
+  phase: 3
+  replaces_what: null
+  alternatives: []
+
+harvested_elements:
+  elements: []
+  verdict_file: "familypai:MEMORY/WORK/20261019-1700_library-unified-retrieval/d25/av/GRILL-AV.md"
+  licence_spdx: "MIT"
+
+licence:
+  spdx: MIT
+  read: "license.spdx_id via gh api repos/run-llama/llama_index (2026-12-30)"
+  notes: "nothing copied"
+
+install:
+  hint: "nothing installed"
+  docs_url: https://github.com/run-llama/llama_index#readme
+  arm64_support: unknown
+
+maintained_by: company
+upstream_fork: null
+upstream_head: 84453fa82764fb8053e4ab9e32d68be486f1230d
+upstream_head_date: 2026-12-21
+last_verified: 2026-12-30
+added_by: d25av
+added_reason: "Library thread row D25av: could another way of cutting lift what a library search returns? Measured, no for boundaries and headers."

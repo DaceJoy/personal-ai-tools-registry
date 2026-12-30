@@ -101,6 +101,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [browser-use](tools/browser-use/meta.yaml) | 2026-12-23 | `68dd14f0b520` | 3 | 👀 watch |
 | [Caveman](tools/caveman/meta.yaml) | 2026-12-02 | `35c0b3066f03` | 1 | 👀 watch |
 | [ChatGPT YouTube Agent Skill](tools/chatgpt-youtube-agent-skill/meta.yaml) | 2026-11-01 | `6314d3c17dfa` | 2 | 👀 watch |
+| [Chonkie (text chunking library)](tools/chonkie/meta.yaml) | 2026-12-30 | `238ce69d870c` | 3 | 👀 watch |
 | [Chrome DevTools MCP](tools/chrome-devtools-mcp/meta.yaml) | 2026-11-01 | `8d009e854f8a` | 2 | 👀 watch |
 | [Claude Code Best Practice (shanraisshan)](tools/claude-code-best-practice/meta.yaml) | 2026-12-23 | `dbe0183e0a6a` | 1 | 👀 watch |
 | [Claude Code Usage Dashboard (phuryn)](tools/claude-usage-phuryn/meta.yaml) | 2026-11-01 | `3eea154474e9` | 2 | 👀 watch |
@@ -148,6 +149,7 @@ Each tool lives in `tools/<tool-id>/` with up to three files:
 | [lemomo-ai/lemo-opuscar (film styles in code for Claude Code)](tools/lemo-opuscar/meta.yaml) | 2026-11-30 | `439b98af08b0` | 3 | 👀 watch |
 | [Leonxlnx/earshot (sound effects and music beds rendered in code)](tools/earshot/meta.yaml) | 2026-11-30 | `7a7f7c5c70d4` | 3 | 👀 watch |
 | [LlamaIndex LiteParse + OCRia-nano-1 (OCR backend)](tools/liteparse-ocria-nano/meta.yaml) | 2026-12-02 | `pypi:litepar` | 3 | 👀 watch |
+| [LlamaIndex MarkdownNodeParser](tools/llama-index-node-parsers/meta.yaml) | 2026-12-30 | `84453fa82764` | 3 | 👀 watch |
 | [Logo Design Skill](tools/logo-design-skill/meta.yaml) | 2026-12-23 | `9e92d677c1c4` | 3 | ✅ active |
 | [LongCat-DeepResearch](tools/longcat-deepresearch/meta.yaml) | 2026-11-01 | `f8d3a99dabba` | 2 | 👀 watch |
 | [MAL19INDUSTRIES/JARVIS-OS-V.2 (voice desktop assistant)](tools/jarvis-os-v2/meta.yaml) | 2026-12-02 | `5fca0ac3e8cf` | 3 | 👀 watch |
